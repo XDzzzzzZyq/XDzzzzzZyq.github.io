@@ -3,37 +3,37 @@
     "slug": "gvae-spatial-transcriptomics",
     "enable": true,
     "category": "research",
-    "title": "PinFuse: Spatial Transcriptomics Data Denoising through Neural Advection-Diffusion Operator",
-    "titleCn": "PinFuse: 基于神经对流扩散算子的空间转录组去噪",
+    "title": "PinFuse: Physics-informed Advection-diffusion Modeling for Subcellular Denoising of High-resolution Spatial Transcriptomics",
+    "titleCn": "PinFuse: 面向高分辨率空间转录组亚细胞去噪的物理信息对流扩散建模",
     "year": "2025",
     "status": "Research Intern · Dr. Yi Zhang",
     "statusCn": "科研实习生 · Yi Zhang教授",
     "affiliation": "Duke University",
     "affiliationCn": "杜克大学",
     "piWebsite": "https://yi-zhang-compbio-lab.github.io/",
-    "summary": "A light-weight graph variational auto-encoder whose decoder is a neural advection-diffusion operator, denoising and deblurring spatial transcriptomics data while respecting graph structure and mass conservation.",
-    "summaryCn": "一个轻量级图变分自编码器，其解码器为神经对流扩散算子，在保持图结构与质量守恒的前提下，实现空间转录组数据的去噪去模糊。",
-    "abstract": "Spatial transcriptomics resolves gene expression in situ, but the measured counts conflate the underlying expression field with two distinct corruptions: zero-inflated observation noise, and the physical diffusion of transcripts during wet-lab capture. Denoisers that treat this as generic count imputation address only the former, and may redistribute expression in ways the underlying transport does not permit. PinFuse is a lightweight graph variational auto-encoder whose decoder is a neural advection-diffusion operator, casting deblurring as an explicit transport process so that localized graph structure and mass conservation are respected by construction while a probabilistic likelihood accounts for the observation noise. PinFuse improves gene reconstruction, latent clustering, and marker purity over recent methods including ResolVI. A manuscript is in preparation for 2026; method details will follow with the publication.",
-    "abstractCn": "空间转录组能在原位测量基因表达，但观测计数中混杂了两种性质不同的失真：零膨胀观测噪声，以及湿实验捕获阶段转录本的物理扩散。把问题当作一般性计数填补的去噪方法只处理了前者，且可能以底层输运过程并不允许的方式重新分配表达量。PinFuse 是一个轻量级图变分自编码器，其解码器为神经对流扩散算子，把去模糊建模为显式的输运过程，使局部图结构与质量守恒由构造得以保持，而观测噪声由一个概率似然刻画。相较 ResolVI 等近期方法，PinFuse 在基因重建、潜空间聚类与 marker 纯净度上均有提升。论文准备中，预计 2026 年发表，具体方法将随发表一并公开。",
+    "summary": "A physics-informed graph variational auto-encoder that encodes a neural advection-diffusion operator, denoising high-resolution spatial transcriptomics and assigning extracellular molecules to their source cells without discarding counts.",
+    "summaryCn": "一个物理信息图变分自编码器：通过学习神经对流扩散算子，实现高分辨率空间转录组去噪，并在不丢弃计数的前提下把胞外分子重归属到来源细胞。",
+    "abstract": "High-resolution spatial transcriptomics profiles gene expression at single-cell and subcellular resolution, but transcript diffusion and imperfect segmentation misassign molecules to neighbouring cells, and high-dimensional gene panels leave counts sparse. PinFuse models the physical transport behind that corruption instead of smoothing it away: a graph variational auto-encoder learns an explicit, mass-conserving advection-diffusion operator, and a frozen second stage returns extracellular molecules to their source cells. On Xenium mouse brain and Visium HD colon cancer, PinFuse improves latent structure, marker purity, and mass conservation over ResolVI, DenoIST, and SPLIT without deleting transcripts.",
+    "abstractCn": "高分辨率空间转录组能在单细胞与亚细胞尺度测量基因表达，但转录本扩散与分割误差会把分子错配到邻近细胞，高维基因面板又使计数稀疏。PinFuse 不去抹平这些噪声，而是建模产生噪声的物理输运：图变分自编码器学习一个显式、质量守恒的对流扩散算子，冻结后的第二阶段再把胞外分子归回来源细胞。在小鼠脑 Xenium 与结肠癌 Visium HD 数据上，PinFuse 在潜空间结构、marker 纯净度与质量守恒上优于 ResolVI、DenoIST 与 SPLIT，且不丢弃转录本。",
     "coverImage": "assets/learning-dynamics.svg",
     "coverAlt": "Cyan learning trajectory drawn through a dark grid of model states.",
     "coverAltCn": "青色的学习轨迹穿过深色模型状态网格。",
     "tags": ["Computational Biology", "Spatial Transcriptomics", "GVAE", "Probabilistic ML", "Single-cell"],
     "tagsCn": ["计算生物", "空间转录组", "GVAE", "概率机器学习", "单细胞"],
     "links": {
-      "github": "",
+      "github": "https://github.com/yi-zhang-compbio-lab/PinFuse",
       "arxiv": "",
       "publication": ""
     },
     "details": [
-      "Treats denoising as a transport-aware reconstruction of the gene expression field rather than generic count imputation.",
-      "Improved downstream tasks including latent clustering and marker purity over recent methods including ResolVI.",
-      "Publication in preparation; method details and code will be released alongside the paper this year."
+      "Models noise as physical transport: an explicit, mass-conserving advection-diffusion operator on local cell graphs, split into directional advection and isotropic diffusion.",
+      "Two stages: PinFuse-cell corrects cell-cell contamination, then a frozen PinFuse-spot reassigns extracellular molecules and subcellular spots to their source cells.",
+      "Outperforms ResolVI, DenoIST, and SPLIT on decontamination, marker purity, and transcript retention; submitted to RECOMB 2027."
     ],
     "detailsCn": [
-      "将去噪建模为考虑输运的基因表达场重建，而非一般性的计数填补。",
-      "相较 ResolVI 等近期方法，在潜空间聚类与 marker 纯净度等下游任务上均有提升。",
-      "论文准备中，具体方法与代码将在今年随论文一并发布。"
+      "把噪声建模为物理输运：在局部细胞图上学习显式、质量守恒的对流扩散算子，并分裂为方向性对流与各向同性扩散。",
+      "分为两个阶段：PinFuse-cell 校正细胞间污染，随后冻结权重、由 PinFuse-spot 把胞外分子与亚细胞 spot 重归属到来源细胞。",
+      "在去污染、marker 纯净度与转录本保留上均优于 ResolVI、DenoIST 与 SPLIT；论文已投稿 RECOMB 2027。"
     ]
   },
   {
