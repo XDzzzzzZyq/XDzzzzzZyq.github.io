@@ -1,0 +1,18 @@
+{
+  "title": "Procedural Memphis",
+  "subtitle": "EXC#1 CM · P6",
+  "summary": "几何节点还没出现的年代，用 Sverchok 程序化生成的全部三维动画。",
+  "tags": [
+    "EXC",
+    "孟菲斯",
+    "Sverchok",
+    "AnimationNodes"
+  ],
+  "body": [
+    "**完整：**https://www.bilibili.com/video/BV17R4y1n7Xr/\n**完成时间：**2021‎.‎9‎.‎21‎",
+    "超级超级感谢@{小言_GAN}老师和@{崩}老师拉着我一起给EXC做了一次CM合作，尝试一下孟菲斯风格在三维和动效中的运用。使用软件为AE+Blender，由于当时Blender还没有几何节点功能，所有的模型和三维动画全部由Sverchok和Animation Node程序化生成。平面动画和合成在AE中完成。很有意思的一次创作经历"
+  ],
+  "links": {
+    "bilibili": "Bilibili"
+  }
+}

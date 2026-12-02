@@ -1,0 +1,57 @@
+{
+  "slug": "diy-renderer",
+  "section": "tools",
+  "date": "2022-01 — 2023-06",
+  "featured": true,
+  "cover": "01.webp",
+  "images": [
+    "01.webp",
+    "02.webp",
+    "03.webp",
+    "04.webp",
+    "05.webp",
+    "06.webp",
+    "07.webp",
+    "08.webp",
+    "09.webp",
+    "10.webp",
+    "11.webp",
+    "12.webp",
+    "13.webp",
+    "14.webp",
+    "15.webp"
+  ],
+  "stats": [
+    {
+      "key": "lines",
+      "value": "10k+"
+    },
+    {
+      "key": "like",
+      "value": "85"
+    }
+  ],
+  "links": [
+    {
+      "key": "repo",
+      "href": "https://github.com/XDzzzzzZyq/OpengL"
+    },
+    {
+      "key": "videoLog",
+      "href": "https://www.bilibili.com/video/BV1MW4y127sQ/"
+    },
+    {
+      "key": "post",
+      "href": "https://www.bilibili.com/opus/812885907506987015"
+    },
+    {
+      "key": "tutorial",
+      "href": "https://learnopengl-cn.github.io/08%20Guest%20Articles/2022/03%20Area%20Lights/"
+    }
+  ],
+  "video": {
+    "bvid": "BV1MW4y127sQ",
+    "cid": "779115204"
+  },
+  "order": 11
+}

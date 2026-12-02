@@ -1,0 +1,18 @@
+{
+  "en": {
+    "01": "Cover poster",
+    "02": "Lyric layout A",
+    "03": "Lyric layout B",
+    "04": "Poster variant",
+    "05": "Lyric sheet",
+    "06": "Color cover"
+  },
+  "cn": {
+    "01": "封面海报",
+    "02": "歌词版式 A",
+    "03": "歌词版式 B",
+    "04": "海报变体",
+    "05": "歌词页",
+    "06": "彩色封面"
+  }
+}

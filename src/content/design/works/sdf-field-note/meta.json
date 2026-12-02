@@ -1,0 +1,34 @@
+{
+  "slug": "sdf-field-note",
+  "section": "tools",
+  "date": "2024-01-02",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp",
+    "02.webp",
+    "03.webp",
+    "04.webp"
+  ],
+  "stats": [
+    {
+      "key": "like",
+      "value": "59"
+    },
+    {
+      "key": "view",
+      "value": "3,758"
+    }
+  ],
+  "links": [
+    {
+      "key": "article",
+      "href": "https://www.bilibili.com/read/cv28960292/"
+    },
+    {
+      "key": "post",
+      "href": "https://www.bilibili.com/opus/881973965200818182"
+    }
+  ],
+  "order": 16
+}

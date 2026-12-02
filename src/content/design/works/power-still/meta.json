@@ -1,0 +1,31 @@
+{
+  "slug": "power-still",
+  "section": "motion",
+  "date": "2021-12-17",
+  "featured": true,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "play",
+      "value": "278,492"
+    },
+    {
+      "key": "length",
+      "value": "0:57"
+    }
+  ],
+  "links": [
+    {
+      "key": "bilibili",
+      "href": "https://www.bilibili.com/video/BV1er4y1U7Mw/"
+    }
+  ],
+  "video": {
+    "bvid": "BV1er4y1U7Mw",
+    "cid": "463019928"
+  },
+  "order": 3
+}

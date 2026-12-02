@@ -1,0 +1,31 @@
+{
+  "slug": "karasu-collab",
+  "section": "motion",
+  "date": "2024-10-12",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "play",
+      "value": "8,877"
+    },
+    {
+      "key": "length",
+      "value": "2:05"
+    }
+  ],
+  "links": [
+    {
+      "key": "bilibili",
+      "href": "https://www.bilibili.com/video/BV1Rv2mY7EHE/"
+    }
+  ],
+  "video": {
+    "bvid": "BV1Rv2mY7EHE",
+    "cid": "26240287897"
+  },
+  "order": 10
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Physics Scatter Script",
+  "subtitle": "Blender add-on",
+  "summary": "Rather than paying two dollars for an add-on, I wrote a crude physics scattering script.",
+  "tags": [
+    "Blender",
+    "Python",
+    "Add-on"
+  ],
+  "body": [
+    "**I saw a handy script the other day (physics-dropper on Blender Market) but it costs two dollars, so — in the spirit of writing it myself rather than spending a cent — I made a crude physical scattering script. It sets properties for the dropped objects and the container, starts and ends the drop, applies the transforms and groups the result. It also meant researching add-on development from zero:** Blender scripting is a hundred times friendlier than AE, with a low barrier, plenty of tutorials and docs, and easy debugging — about as hard as AE expressions."
+  ],
+  "links": {
+    "post": "Post"
+  }
+}

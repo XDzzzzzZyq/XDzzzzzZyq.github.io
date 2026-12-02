@@ -1,0 +1,50 @@
+{
+  "slug": "gene-expression-neural-ode",
+  "enable": true,
+  "category": "research",
+  "title": "Gene Expression Field Estimation via Poisson Resampling and Neural ODEs",
+  "titleCn": "通过泊松重采样与神经 ODE 估计基因表达场",
+  "year": "2024-2025",
+  "status": "Research Intern · Dr. Yi Zhang",
+  "statusCn": "科研实习生 · Yi Zhang教授",
+  "affiliation": "Duke University",
+  "affiliationCn": "杜克大学",
+  "piWebsite": "https://yi-zhang-compbio-lab.github.io/",
+  "summary": "Modeling spatial transcriptomics as Poisson sampling on a diffused gene expression field, with a reversed Neural ODE process for reliable sample generation.",
+  "summaryCn": "将空间转录组建模为扩散后基因表达场上的泊松采样过程，并用反向神经 ODE 生成可靠样本。",
+  "abstract": "Spatial transcriptomics returns sparse counts drawn from a continuous expression field that has already been blurred by transcript diffusion, which makes recovering the field an inverse problem rather than a smoothing exercise. This work formulates the measurement as a spatial Poisson sampling process over a diffused gene expression field, and reconstructs the field by reversing the diffusion with a Neural ODE. Since the reversed process is difficult to train from sparse supervision alone, training combines supervised pretraining with semi-supervised operator learning. The resulting model reconstructs the mean field accurately from sparse samples, and treats advection-diffusion simulation as an explicit forward model for biological measurement rather than an analogy.",
+  "abstractCn": "空间转录组给出的是稀疏计数，而它们采自一个已被转录本扩散模糊过的连续表达场，因此恢复该场是一个反问题，而非简单的平滑处理。本工作将测量过程形式化为扩散后基因表达场上的空间泊松采样，并用神经 ODE 反演扩散来重建该场。由于仅凭稀疏监督难以训练反向过程，训练结合了监督预训练与半监督算子学习。所得模型能从稀疏样本准确重建均值场，并把对流扩散仿真作为生物测量的显式前向模型，而不只是一个类比。",
+  "coverImage": "assets/learning-dynamics.svg",
+  "coverAlt": "Cyan learning trajectory drawn through a dark grid of model states.",
+  "coverAltCn": "青色的学习轨迹穿过深色模型状态网格。",
+  "tags": [
+    "Computational Biology",
+    "Neural ODE",
+    "Poisson Process",
+    "Spatial Transcriptomics",
+    "Operator Learning",
+    "Fluid Dynamics"
+  ],
+  "tagsCn": [
+    "计算生物",
+    "神经 ODE",
+    "泊松过程",
+    "空间转录组",
+    "算子学习",
+    "流体力学"
+  ],
+  "links": {
+    "github": "",
+    "arxiv": "",
+    "publication": ""
+  },
+  "details": [
+    "Combined supervised pretraining with semi-supervised operator learning to stabilize reversed Neural ODE training.",
+    "Reconstructed gene expression mean fields from sparse samples on 2D tissue grids."
+  ],
+  "detailsCn": [
+    "结合监督预训练与半监督算子学习，稳定了反向神经 ODE 的训练。",
+    "在二维组织网格上从稀疏样本重建了基因表达均值场。"
+  ],
+  "order": 3
+}

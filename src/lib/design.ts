@@ -1,9 +1,8 @@
 import en from "../content/design/en.json";
 import cn from "../content/design/cn.json";
-import imageNames from "../content/design/image-names.json";
 import mentions from "../content/design/mentions.json";
 import { interpolate, otherLang, type Lang } from "./i18n";
-import { sectionIndex, type WorkSection } from "../data/works";
+import { getWork, sectionIndex, type WorkSection } from "../data/works";
 
 export type SectionText = {
   /** Section names stay untranslated (Motion / Graphic / Tools). */
@@ -23,7 +22,6 @@ export type WorkText = {
 export type DesignDict = {
   ui: typeof en.ui;
   sections: Record<WorkSection, SectionText>;
-  works: Record<string, WorkText>;
 };
 
 type MentionEntry = {
@@ -32,10 +30,20 @@ type MentionEntry = {
 };
 
 type MentionTable = Record<Lang, Record<string, MentionEntry>>;
-type ImageNameTable = Record<Lang, Record<string, Record<string, string>>>;
-
 const designMentionTables = mentions as MentionTable;
-const designImageTables = imageNames as ImageNameTable;
+
+const workTexts = import.meta.glob("../content/design/works/*/{en,cn}.json", {
+  eager: true,
+  import: "default",
+}) as Record<string, WorkText>;
+const imageNames = import.meta.glob("../content/design/works/*/image-names.json", {
+  eager: true,
+  import: "default",
+}) as Record<string, Record<Lang, Record<string, string>>>;
+const workSources = import.meta.glob("../content/design/works/*/meta.json", {
+  eager: true,
+  import: "default",
+}) as Record<string, { images: string[] }>;
 
 const dictionaries: Record<Lang, DesignDict> = {
   en: en as DesignDict,
@@ -77,12 +85,13 @@ export const getSectionText = (lang: Lang, section: WorkSection) => ({
 });
 
 export const getWorkText = (lang: Lang, slug: string): WorkText | undefined =>
-  getDesignDict(lang).works[slug];
+  workTexts[`../content/design/works/${slug}/${lang}.json`];
 
 export const getWorkImageText = (lang: Lang, slug: string, src: string): string | undefined => {
-  const fileName = src.split("/").pop()?.replace(/\.[^.]+$/, "");
+  const index = getWork(slug)?.images.indexOf(src) ?? -1;
+  const fileName = workSources[`../content/design/works/${slug}/meta.json`]?.images[index]?.replace(/\.[^.]+$/, "");
   if (!fileName) return undefined;
-  return designImageTables[lang]?.[slug]?.[fileName];
+  return imageNames[`../content/design/works/${slug}/image-names.json`]?.[lang]?.[fileName];
 };
 
 export const statLabel = (lang: Lang, key: string): string => {
@@ -135,18 +144,3 @@ export const renderDesignInline = (lang: Lang, value: string): string => {
     }
   );
 };
-
-/**
- * Point an asset path at one of the small copies that `scripts/thumbs.mjs`
- * writes beside the originals.
- *
- * Only the hub's section strip uses this — `sm` is 640px with animation frozen
- * to frame one. Everywhere else, including the work cards, the detail stack and
- * the lightbox, shows the original.
- *
- * Anything outside /design/assets/ is returned untouched.
- */
-export const derived = (src: string, size: "sm"): string =>
-  src.startsWith("/design/assets/")
-    ? src.replace("/design/assets/", `/design/derived/${size}/`).replace(/\.(png|jpe?g)$/i, ".webp")
-    : src;

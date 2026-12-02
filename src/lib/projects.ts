@@ -1,5 +1,4 @@
 import { getCollection, render, type CollectionEntry } from "astro:content";
-import rawProjects from "../data/projects.json";
 import { otherLang, type Lang } from "./i18n";
 
 export type ProjectCategory = "research" | "personal";
@@ -13,6 +12,7 @@ export type ProjectLinks = {
 
 export type ProjectRecord = {
   slug: string;
+  order: number;
   enable?: boolean;
   category: ProjectCategory;
   title: string;
@@ -79,7 +79,24 @@ export type SearchProjectRecord = SearchProject & {
   alt: SearchProjectText;
 };
 
-const projects = rawProjects as ProjectRecord[];
+const projectFiles = import.meta.glob("../content/projects/*/meta.json", {
+  eager: true,
+  import: "default",
+}) as Record<string, ProjectRecord>;
+const assetUrls = import.meta.glob("../content/projects/*/assets/*", {
+  eager: true,
+  query: "?url",
+  import: "default",
+}) as Record<string, string>;
+
+const projects = Object.values(projectFiles)
+  .sort((a, b) => a.order - b.order)
+  .map((project) => {
+    const path = `../content/projects/${project.slug}/${project.coverImage}`;
+    const coverImage = assetUrls[path];
+    if (!coverImage) throw new Error(`Missing research cover: ${path}`);
+    return { ...project, coverImage };
+  });
 
 const pickLocalized = (lang: Lang, en: string, cn?: string): string =>
   lang === "cn" && cn ? cn : en;
@@ -109,12 +126,6 @@ export const getProject = (slug: string): ProjectRecord | undefined =>
 
 export const getProjectsByCategory = (category: ProjectCategory): ProjectRecord[] =>
   getProjects().filter((project) => (project.category || "research") === category);
-
-export const coverUrl = (coverImage: string): string => {
-  if (coverImage.startsWith("assets/")) return `/research/${coverImage}`;
-  if (coverImage.startsWith("/")) return coverImage;
-  return `/research/${coverImage}`;
-};
 
 export const getSearchIndex = (lang: Lang): SearchProjectRecord[] =>
   getProjects().map((project) => {

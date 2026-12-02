@@ -1,0 +1,31 @@
+{
+  "slug": "irradiate",
+  "section": "motion",
+  "date": "2023-07-23",
+  "featured": true,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "play",
+      "value": "81,479"
+    },
+    {
+      "key": "length",
+      "value": "0:29"
+    }
+  ],
+  "links": [
+    {
+      "key": "bilibili",
+      "href": "https://www.bilibili.com/video/BV1PX4y1n7rv/"
+    }
+  ],
+  "video": {
+    "bvid": "BV1PX4y1n7rv",
+    "cid": "1206706338"
+  },
+  "order": 1
+}

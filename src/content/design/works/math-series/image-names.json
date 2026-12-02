@@ -1,0 +1,18 @@
+{
+  "en": {
+    "01": "Itô-isometry (light)",
+    "02": "Itô-isometry (dark)",
+    "03": "Urysohn's Lemma (light)",
+    "04": "Urysohn's Lemma (dark)",
+    "05": "Quadratic Variation (green)",
+    "06": "Quadratic Variation (purple)"
+  },
+  "cn": {
+    "01": "Itô 等距（浅色）",
+    "02": "Itô 等距（深色）",
+    "03": "Urysohn 引理（浅色）",
+    "04": "Urysohn 引理（深色）",
+    "05": "二次变差（绿色）",
+    "06": "二次变差（紫色）"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "opengl-renderer",
+  "enable": true,
+  "category": "personal",
+  "title": "GPU (OpenGL) based Renderer Development",
+  "titleCn": "基于 GPU（OpenGL）的渲染器开发",
+  "year": "2022-Now",
+  "status": "Independent Project",
+  "statusCn": "个人项目",
+  "affiliation": "Individual",
+  "affiliationCn": "个人",
+  "summary": "Long-term personal C++/OpenGL real-time rendering engine: 30,000+ lines, 600+ commits, with PBR, SDFs, real-time global illumination, and reproductions of 3 SIGGRAPH works.",
+  "summaryCn": "长期维护的个人 C++/OpenGL 实时渲染引擎：3 万+ 行、600+ 次提交，包含 PBR、SDF、实时全局光照，以及 3 个 SIGGRAPH 作品复现。",
+  "abstract": "Real-time rendering techniques are most reliably understood by implementing them, but renderers written at course scale rarely reach the methods that decide whether an image is physically correct. This is a real-time rendering engine written from scratch in C++ and modern OpenGL over more than four years, spanning 30,000+ lines across 600+ commits. It covers physically based rendering and radiometry, high-quality shadowing, signed distance fields, spatio-temporal denoising, and real-time global illumination, and reproduces three SIGGRAPH works alongside a reading of 30+ foundational and state-of-the-art graphics papers. Because every technique lands in one coherent pipeline rather than an isolated demo, the engine doubles as a testbed where each addition is validated against the others, and as sustained practice in GPU architecture, high-performance computing, and shader programming.",
+  "abstractCn": "实时渲染技术最可靠的理解方式是把它实现出来，但课程规模的渲染器往往触及不到那些决定画面是否物理正确的方法。本项目是一个从零用 C++ 与现代 OpenGL 编写、持续四年以上的实时渲染引擎，累计 30,000+ 行代码、600+ 次提交。内容覆盖基于物理的渲染与辐射度学、高质量阴影、符号距离场、时空去噪与实时全局光照，并在研读 30+ 篇基础与前沿图形学论文的同时复现了 3 个 SIGGRAPH 工作。由于每项技术都落在同一条连贯管线中而非孤立的 demo 里，这个引擎同时充当了相互验证的实验平台，以及在 GPU 架构、高性能计算与着色器编程上的长期训练。",
+  "coverImage": "assets/geometric-systems.svg",
+  "coverAlt": "Geometric shapes and cyan circle on a warm grid background.",
+  "coverAltCn": "几何形状与青色圆点，置于暖色网格背景上。",
+  "tags": [
+    "OpenGL",
+    "C++",
+    "PBR",
+    "Real-time GI",
+    "SDF"
+  ],
+  "tagsCn": [
+    "OpenGL",
+    "C++",
+    "PBR",
+    "实时全局光照",
+    "SDF"
+  ],
+  "links": {
+    "github": "https://github.com/XDzzzzzZyq/OpengL",
+    "website": "https://xdzzzzzzyq.github.io/OpengL/",
+    "arxiv": "",
+    "publication": ""
+  },
+  "details": [
+    "Four-plus-year independent project: 30,000+ LOC of C++/OpenGL across 600+ commits.",
+    "Reproduced three SIGGRAPH works and explored 30+ foundational graphics papers."
+  ],
+  "detailsCn": [
+    "四年以上的个人项目：30,000+ 行 C++/OpenGL，600+ 次提交。",
+    "复现了 3 个 SIGGRAPH 作品，并研究了 30+ 篇基础图形学论文。"
+  ],
+  "order": 7
+}

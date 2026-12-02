@@ -1,0 +1,20 @@
+{
+  "title": "IsekaiType",
+  "subtitle": "Rune typeface / ornament",
+  "summary": "A hand-made rune typeface: Latin letters, the four Mandarin tones, base-twelve numerals.",
+  "tags": [
+    "Typeface",
+    "Graphics design",
+    "Ornament"
+  ],
+  "body": [
+    "A while ago (in a fit of chuunibyou) I built a rune typeface that works as a decorative element or an ornament. Only Latin letters, the four Mandarin tones and some punctuation are done; Chinese can be written in pinyin.",
+    "**Numbers are base twelve, with 10 and 11 written as \"#\" and \"$\". Tones:** 1st \"<\", 2nd \">\", 3rd \"^\", 4th \"\\\".",
+    "People said it looks like writing from another world, so it is called IsekaiType. Give it a try — the download link is in the pinned comment.",
+    "**Follow-up (2022-04):** because every stroke is its own shape, a stroke-splitting script can pull the strokes apart, which makes handwriting animation with autofill very convenient."
+  ],
+  "links": {
+    "post": "Post",
+    "strokePost": "Stroke script post"
+  }
+}

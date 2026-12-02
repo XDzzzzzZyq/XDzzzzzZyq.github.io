@@ -8,7 +8,7 @@ compatibility: opencode
 ## What I do
 
 I keep `src/content/i18n/en.json` and `src/content/i18n/cn.json` in lock-step, and
-keep `src/content/projects/en/<slug>.md` and `src/content/projects/cn/<slug>.md`
+keep `src/content/projects/<slug>/en.md` and `src/content/projects/<slug>/cn.md`
 in lock-step. I support four scopes, picked by the user's request:
 
 | Scope            | Trigger phrases                                                     | What I touch                                                       |
@@ -20,8 +20,8 @@ in lock-step. I support four scopes, picked by the user's request:
 
 Default translation direction: detect from filenames.
 
-- `src/content/projects/cn/*.md` → translate to English (`src/content/projects/en/*.md`)
-- `src/content/projects/en/*.md` → translate to Chinese (`src/content/projects/cn/*.md`)
+- `src/content/projects/<slug>/cn.md` → translate to English (`en.md` in the same folder)
+- `src/content/projects/<slug>/en.md` → translate to Chinese (`cn.md` in the same folder)
 - `src/content/i18n/en.json` → translate to Chinese → write to `cn.json`
 - `src/content/i18n/cn.json` → translate to English → write to `en.json`
 - `src/content/i18n/<other>.json` → ask the user which language to target
@@ -37,11 +37,11 @@ src/
     i18n/
       en.json                # English UI strings
       cn.json                # Chinese UI strings
-    projects/
-      en/<slug>.md           # English project body, required
-      cn/<slug>.md           # Chinese project body, required for parity
-  data/
-    projects.json            # project registry (NOT translated; keys stay in English)
+    projects/<slug>/
+      meta.json              # project metadata (NOT translated by this skill)
+      en.md                  # English project body, required
+      cn.md                  # Chinese project body, required for parity
+      assets/                # cover and other project images
   pages/
     research/index.astro
     research/[slug].astro
@@ -51,7 +51,7 @@ src/
 
 Key constraints:
 
-- `src/data/projects.json` keys are NOT translated. The `slug` field is
+- `src/content/projects/<slug>/meta.json` keys are NOT translated. The `slug` field is
   a stable identifier used in URLs and filenames. Field names stay in
   English. The English *values* inside JSON entries (title, summary,
   abstract, status, details) are likewise not translated via this skill —
@@ -109,8 +109,8 @@ Key constraints:
 6. **Verify.**
    - Run `python3 -c "import json; json.load(open('src/content/i18n/en.json'))"`
      and the same for `cn.json` — both must parse.
-   - For markdown, list `src/content/projects/en` and `src/content/projects/cn`
-     and confirm every slug has both files, and that no file is empty.
+   - For markdown, list `src/content/projects/*/` and confirm every listed
+     project's folder has both nonempty language files.
    - Optionally run `npm run build` to confirm the pages still compile.
 
 7. **Report.** Tell the user which files were touched, which keys
@@ -131,7 +131,7 @@ When the user wants to add a third language (e.g. `ja`):
 
 1. Copy `src/content/i18n/en.json` → `src/content/i18n/<code>.json`.
 2. Add a matching page tree under `src/pages/research/<code>/`.
-3. Add `src/content/projects/<code>/<slug>.md` files.
+3. Add `src/content/projects/<slug>/<code>.md` files.
 4. Update `.opencode/skills/translate/SKILL.md` (this file) to
    include the new code in the default-direction rules above.
 5. Update the lang switcher labels in both dictionaries

@@ -1,0 +1,23 @@
+{
+  "slug": "physics-dropper",
+  "section": "tools",
+  "date": "2022-02-09",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "like",
+      "value": "81"
+    }
+  ],
+  "links": [
+    {
+      "key": "post",
+      "href": "https://www.bilibili.com/opus/625128980945569019"
+    }
+  ],
+  "order": 14
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "nebula-overlap",
+  "section": "motion",
+  "date": "2023-11-11",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "play",
+      "value": "2,277"
+    },
+    {
+      "key": "length",
+      "value": "0:13"
+    }
+  ],
+  "links": [
+    {
+      "key": "bilibili",
+      "href": "https://www.bilibili.com/video/BV16N411M7da/"
+    }
+  ],
+  "video": {
+    "bvid": "BV16N411M7da",
+    "cid": "1328955927"
+  },
+  "order": 8
+}

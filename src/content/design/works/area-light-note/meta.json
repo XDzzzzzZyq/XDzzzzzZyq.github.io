@@ -1,0 +1,34 @@
+{
+  "slug": "area-light-note",
+  "section": "tools",
+  "date": "2023-06-16",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp",
+    "02.webp",
+    "03.webp",
+    "04.webp"
+  ],
+  "stats": [
+    {
+      "key": "like",
+      "value": "70"
+    },
+    {
+      "key": "view",
+      "value": "3,149"
+    }
+  ],
+  "links": [
+    {
+      "key": "article",
+      "href": "https://www.bilibili.com/read/cv24390369/"
+    },
+    {
+      "key": "post",
+      "href": "https://www.bilibili.com/opus/807663862930210816"
+    }
+  ],
+  "order": 17
+}

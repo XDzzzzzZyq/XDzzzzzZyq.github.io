@@ -1,0 +1,38 @@
+{
+  "en": {
+    "10": "Ceiling canopy",
+    "11": "Concrete atrium",
+    "12": "Pipe stairwell",
+    "13": "Tunnel descent",
+    "14": "Portal room",
+    "15": "Booth study",
+    "16": "Dark gallery",
+    "01": "Pastel courtyard",
+    "02": "Yellow stairwell",
+    "03": "Night facade",
+    "04": "Sunset atrium",
+    "05": "White stairwell",
+    "06": "Green stairwell",
+    "07": "Sepia stairwell",
+    "08": "Blue stairwell",
+    "09": "Floating installation"
+  },
+  "cn": {
+    "10": "天花穹顶",
+    "11": "混凝土中庭",
+    "12": "管线楼梯间",
+    "13": "隧道下行",
+    "14": "门洞空间",
+    "15": "展位研究",
+    "16": "暗色展厅",
+    "01": "粉彩庭院",
+    "02": "黄色楼梯间",
+    "03": "夜景立面",
+    "04": "日落中庭",
+    "05": "白色楼梯间",
+    "06": "绿色楼梯间",
+    "07": "棕调楼梯间",
+    "08": "蓝色楼梯间",
+    "09": "悬浮装置厅"
+  }
+}

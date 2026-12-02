@@ -2,7 +2,7 @@ Project overview
 - This is an Astro 5 static personal website compiled to GitHub Pages.
 - Source lives in `src/`; public assets live in `public/`.
 - Animations use GSAP (ScrollTrigger, SplitText) from npm.
-- Assets live under `public/res/` and `public/research/assets/`.
+- Shared assets live under `public/res/`; project assets live with their content in `src/content/`.
 - The site will evolve: keep refactors easy and structure clear.
 
 Information architecture

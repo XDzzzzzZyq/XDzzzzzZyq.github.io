@@ -1,0 +1,46 @@
+{
+  "slug": "control-scenes",
+  "section": "graphic",
+  "date": "2021-12 — 2022-04",
+  "featured": true,
+  "cover": "01.webp",
+  "images": [
+    "01.webp",
+    "02.webp",
+    "03.webp",
+    "04.webp",
+    "05.webp",
+    "06.webp",
+    "07.webp",
+    "08.webp",
+    "09.webp",
+    "10.webp",
+    "11.webp",
+    "12.webp",
+    "13.webp",
+    "14.webp",
+    "15.webp",
+    "16.webp"
+  ],
+  "stats": [
+    {
+      "key": "scenes",
+      "value": "9+"
+    },
+    {
+      "key": "like",
+      "value": "106 / 75"
+    }
+  ],
+  "links": [
+    {
+      "key": "control67",
+      "href": "https://www.bilibili.com/opus/644932993633222697"
+    },
+    {
+      "key": "controlEarly",
+      "href": "https://www.bilibili.com/opus/600352719074693850"
+    }
+  ],
+  "order": 20
+}

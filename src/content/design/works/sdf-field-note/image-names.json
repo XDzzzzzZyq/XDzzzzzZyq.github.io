@@ -1,0 +1,14 @@
+{
+  "en": {
+    "01": "Scene reference A",
+    "02": "Scene reference B",
+    "03": "Trilinear interpolation diagram",
+    "04": "SDF visualization"
+  },
+  "cn": {
+    "01": "场景参考 A",
+    "02": "场景参考 B",
+    "03": "三线性插值图",
+    "04": "距离场可视化"
+  }
+}

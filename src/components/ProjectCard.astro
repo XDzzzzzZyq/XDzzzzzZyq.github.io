@@ -1,6 +1,6 @@
 ---
 import type { ProjectRecord } from "../lib/projects";
-import { coverUrl, localizeProject } from "../lib/projects";
+import { localizeProject } from "../lib/projects";
 import { projectHref, type Lang } from "../lib/i18n";
 
 type Props = {
@@ -12,7 +12,7 @@ type Props = {
 const { project, lang, index } = Astro.props;
 const text = localizeProject(project, lang);
 const href = projectHref(lang, project.slug);
-const cover = coverUrl(project.coverImage);
+const cover = project.coverImage;
 const links = project.links ?? {};
 const hasLinks = Boolean(links.github || links.website || links.arxiv || links.publication);
 const label = String(index).padStart(2, "0");

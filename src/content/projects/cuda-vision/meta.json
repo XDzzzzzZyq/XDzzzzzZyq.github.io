@@ -1,0 +1,47 @@
+{
+  "slug": "cuda-vision",
+  "enable": true,
+  "category": "personal",
+  "title": "CUDA Image Processing Operator Development",
+  "titleCn": "CUDA 图像处理算子开发",
+  "year": "2024",
+  "status": "Course Project · CS 207",
+  "statusCn": "课程项目 · CS 207",
+  "affiliation": "Duke Kunshan University",
+  "affiliationCn": "昆山杜克大学",
+  "summary": "CUDA-accelerated Python image processing and computer vision library: convolution, geometric transforms, dithering, morphology, and texture segmentation on the GPU.",
+  "summaryCn": "CUDA 加速的 Python 图像处理与计算机视觉库：卷积、几何变换、抖动、形态学和纹理分割均在 GPU 上实现。",
+  "abstract": "Classical image-processing operators are normally studied through library calls that hide the memory behaviour actually determining their cost on a GPU. Built for CS207: Image Data Science, this project implements a CUDA-accelerated Python library for image processing and computer vision from scratch, covering convolution, geometric transformations including non-linear warps, dithering, morphological operations, and texture segmentation. The operators are exposed as PyTorch extensions callable directly from Python, which keeps host-device copies out of the pipeline, and are tuned with shared-memory staging to raise cache hit rates and reduce memory traffic. The library therefore serves as a concrete account of how operator throughput on a GPU is governed by memory access rather than arithmetic.",
+  "abstractCn": "经典图像处理算子通常是通过库调用来学习的，而库调用恰好隐藏了真正决定其 GPU 开销的内存行为。本项目基于 CS207: Image Data Science 课程，从零实现了一个 CUDA 加速的 Python 图像处理与计算机视觉库，涵盖卷积、几何变换（含非线性扭曲）、抖动、形态学操作与纹理分割。算子以 PyTorch 扩展的形式暴露、可从 Python 直接调用，使主机与设备间的内存拷贝不进入流水线；并借助 shared memory 暂存等手段提升缓存命中、降低内存吞吐。由此，这个库成为一份具体的说明：GPU 上算子的吞吐由内存访问而非算术运算决定。",
+  "coverImage": "assets/notion-knowledge.svg",
+  "coverAlt": "Layered note pages with mathematical marks and a cyan path.",
+  "coverAltCn": "分层笔记页、数学符号与一条青色路径。",
+  "tags": [
+    "CUDA",
+    "Image Processing",
+    "Computer Vision",
+    "Python",
+    "HPC"
+  ],
+  "tagsCn": [
+    "CUDA",
+    "图像处理",
+    "计算机视觉",
+    "Python",
+    "高性能计算"
+  ],
+  "links": {
+    "github": "https://github.com/XDzzzzzZyq/cuda-vision",
+    "arxiv": "",
+    "publication": ""
+  },
+  "details": [
+    "Implemented convolution, geometric transforms, dithering, morphology, and texture segmentation on GPU.",
+    "Explored hybrid PyTorch + CUDA + C++ pipelines for research prototyping."
+  ],
+  "detailsCn": [
+    "在 GPU 上实现了卷积、几何变换、抖动、形态学与纹理分割。",
+    "探索了 PyTorch + CUDA + C++ 的混合流程，用于研究原型开发。"
+  ],
+  "order": 8
+}

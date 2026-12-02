@@ -1,0 +1,49 @@
+{
+  "slug": "joint-distribution-flow-matching",
+  "enable": true,
+  "category": "research",
+  "title": "MissingJiT: Learning the Joint Distribution of Satellite Imagery from Missing Data",
+  "titleCn": "MissingJiT: 从缺失数据中学习卫星影像的联合分布",
+  "year": "2025-2026",
+  "status": "Research Assistant · Dr. Zuchuan Li",
+  "statusCn": "科研助理 · Zuchuan Li教授",
+  "affiliation": "Duke Kunshan University",
+  "affiliationCn": "昆山杜克大学",
+  "summary": "MissingJiT learns the joint distribution of satellite imagery directly from incomplete observations, then performs posterior sampling in the resulting flow-matching model to inpaint missing regions.",
+  "summaryCn": "MissingJiT 直接从不完整观测中学习卫星影像的联合分布，并在得到的 flow matching 模型上做后验采样，以补全缺失区域。",
+  "abstract": "Diffusion posterior sampling (DPS) turns a pretrained generative model into a solver for general inverse problems, but it assumes a score model already trained on the joint distribution of complete high-dimensional data. Satellite imagery breaks that assumption: clouds, sensor gaps, and failed acquisitions leave only incomplete observations, so no complete dataset exists from which to learn the joint distribution. MissingJiT learns this joint distribution directly from missing data — requiring no complete reference — and performs posterior sampling in the resulting flow-matching model, so conditioning on partial observations enables spatially coherent inpainting without task-specific retraining. Unconditioned sampling already reveals realistic geophysical structure. A manuscript is in preparation; method details will follow with the publication this year.",
+  "abstractCn": "Diffusion posterior sampling（DPS）能把预训练生成模型变成通用反问题求解器，但它假设已有一个在完整高维数据联合分布上训练好的 score 模型。卫星影像不满足这一假设：云层、传感器缺口与失败的获取只留下不完整观测，因此并不存在可用于学习联合分布的完整数据集。MissingJiT 直接从缺失数据中学习该联合分布——无需任何完整参考——并在得到的 flow matching 模型上执行后验采样，从而以部分观测为条件、无需任务特定重训练即可实现空间连贯的影像补全。无条件采样已能呈现真实的地球物理结构。论文准备中，具体方法将随今年的发表一并公开。",
+  "coverImage": "assets/learning-dynamics.svg",
+  "coverAlt": "Cyan learning trajectory drawn through a dark grid of model states.",
+  "coverAltCn": "青色的学习轨迹穿过深色模型状态网格。",
+  "tags": [
+    "Flow Matching",
+    "Diffusion Posterior Sampling",
+    "JiT",
+    "Missing Data",
+    "Satellite Inpainting"
+  ],
+  "tagsCn": [
+    "Flow Matching",
+    "Diffusion Posterior Sampling",
+    "JiT",
+    "缺失数据",
+    "卫星影像补全"
+  ],
+  "links": {
+    "github": "",
+    "arxiv": "",
+    "publication": ""
+  },
+  "details": [
+    "Learns the joint distribution of satellite imagery directly from incomplete observations, requiring no complete reference dataset.",
+    "Adapts posterior sampling to a flow-matching model, so partial observations can be inpainted without task-specific retraining.",
+    "Publication in preparation; method details will be released alongside the paper this year."
+  ],
+  "detailsCn": [
+    "直接从不完整观测中学习卫星影像的联合分布，无需任何完整参考数据集。",
+    "将后验采样适配到 flow matching 模型，无需任务特定重训练即可补全部分观测。",
+    "论文准备中，具体方法将在今年随论文一并发布。"
+  ],
+  "order": 1
+}

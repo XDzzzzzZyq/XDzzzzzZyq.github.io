@@ -1,0 +1,31 @@
+{
+  "slug": "huawen-hupo",
+  "section": "motion",
+  "date": "2023-11-11",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "play",
+      "value": "5,726"
+    },
+    {
+      "key": "length",
+      "value": "0:11"
+    }
+  ],
+  "links": [
+    {
+      "key": "bilibili",
+      "href": "https://www.bilibili.com/video/BV1KC4y1S7hz/"
+    }
+  ],
+  "video": {
+    "bvid": "BV1KC4y1S7hz",
+    "cid": "1328947735"
+  },
+  "order": 7
+}

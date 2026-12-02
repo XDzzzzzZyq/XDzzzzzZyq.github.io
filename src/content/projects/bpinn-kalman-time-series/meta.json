@@ -1,0 +1,49 @@
+{
+  "slug": "bpinn-kalman-time-series",
+  "enable": true,
+  "category": "research",
+  "title": "Solving Time Series Inverse Problem by Combining Bayesian-PINN with Kalman Filter",
+  "titleCn": "结合 Bayesian-PINN 与 Kalman 滤波求解时间序列反问题",
+  "year": "2023-2024",
+  "status": "Research Assistant · Dr. Zuchuan Li",
+  "statusCn": "科研助理 · Zuchuan Li教授",
+  "affiliation": "Duke Kunshan University",
+  "affiliationCn": "昆山杜克大学",
+  "summary": "A Bayesian-PINN and Kalman Filter hybrid for field dynamics inverse problems, with a patched covariance method to improve filter performance.",
+  "summaryCn": "基于 Bayesian-PINN 与 Kalman 滤波的混合模型，用于场动力系统反问题，并通过补丁协方差方法提升滤波性能。",
+  "abstract": "Recovering the state or the parameters of a field dynamical system from sparse, noisy time series requires both a physical prior and a calibrated notion of uncertainty; a deterministic PINN supplies the former and a filter the latter, but neither supplies both. This work couples Bayesian neural networks, physics-informed neural networks, and stochastic differential equations with a Kalman filter, so that a physics-constrained posterior is propagated forward in time and fused with incoming observations. Because a discretized field leaves the global covariance impractical to form or invert, a patched covariance method restricts the estimate to spatially local blocks, which lowers cost and improves stability when observations are sparse or irregular. The pipeline is implemented in PyTorch with a CUDA-accelerated differentiable 2D advection-diffusion solver as the neural operator backend; the patched covariance improves convergence speed and stability over a full-covariance baseline.",
+  "abstractCn": "要从稀疏、含噪的时序观测中恢复场动力系统的状态或参数，既需要物理先验，也需要可校准的不确定性；确定性 PINN 只提供前者，滤波器只提供后者，二者单独都不够。本工作将贝叶斯神经网络、物理信息神经网络与随机微分方程同 Kalman 滤波耦合，使受物理约束的后验沿时间向前传播，并与新到观测融合。由于物理场离散化后全局协方差难以构造与求逆，分片协方差方法把估计限制在空间局部块上，从而降低开销，并在观测稀疏或不规则时更稳定。整套流程基于 PyTorch 实现，并以一个 CUDA 加速的可微二维对流-扩散求解器作为神经算子后端；相较全协方差基线，分片协方差在收敛速度与稳定性上均有改善。",
+  "coverImage": "assets/geometric-systems.svg",
+  "coverAlt": "Geometric shapes and cyan circle on a warm grid background.",
+  "coverAltCn": "几何形状与青色圆点，置于暖色网格背景上。",
+  "tags": [
+    "Bayesian NN",
+    "PINN",
+    "Kalman Filter",
+    "SDE",
+    "Inverse Problem",
+    "CUDA"
+  ],
+  "tagsCn": [
+    "贝叶斯神经网络",
+    "PINN",
+    "Kalman 滤波",
+    "SDE",
+    "反问题",
+    "CUDA"
+  ],
+  "links": {
+    "github": "https://github.com/XDzzzzzZyq/b-pinn-kalman-filter",
+    "arxiv": "",
+    "publication": ""
+  },
+  "details": [
+    "Implemented B-PINN-Kalman in PyTorch and replicated related flow estimation and image generation papers.",
+    "Built a CUDA-accelerated 2D advection-diffusion fluid solver as a neural operator backend."
+  ],
+  "detailsCn": [
+    "在 PyTorch 中实现了 B-PINN-Kalman，并复现了相关流场估计与图像生成论文。",
+    "构建了 CUDA 加速的二维对流-扩散流体求解器作为神经算子后端。"
+  ],
+  "order": 4
+}

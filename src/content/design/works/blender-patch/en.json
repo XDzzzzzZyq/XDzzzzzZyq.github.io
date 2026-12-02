@@ -1,0 +1,19 @@
+{
+  "title": "Blender Curve Radius Patch",
+  "subtitle": "Curve sculpting #117101",
+  "summary": "First contribution to Blender: a radius property and interpolation for curve sculpting.",
+  "tags": [
+    "Open source",
+    "Blender",
+    "C++"
+  ],
+  "body": [
+    "My first contribution to Blender.",
+    "Someone raised in the issue tracker that curve sculpting had no radius property (#117101), which is inconvenient, so I helped complete that part of the code. The patch (999dfce736) adds a custom initial radius and interpolation from surrounding curve radii, taking radius variation along a curve into account. It should land in 4.1. Next I hope to help with EEVEE-Next.",
+    "Walking through an open-source workflow from scratch taught me a lot. Blender has its own chat so communication is easy and the maintainers answer patiently; only the time difference made PR review slow. Maintaining a community this efficiently is impressive."
+  ],
+  "links": {
+    "post": "Post",
+    "issue": "Issue #117101"
+  }
+}

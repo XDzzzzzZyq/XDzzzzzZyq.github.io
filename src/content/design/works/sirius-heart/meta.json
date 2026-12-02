@@ -1,0 +1,35 @@
+{
+  "slug": "sirius-heart",
+  "section": "motion",
+  "date": "2024-12-27",
+  "featured": true,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "play",
+      "value": "315,766"
+    },
+    {
+      "key": "length",
+      "value": "10:14"
+    }
+  ],
+  "links": [
+    {
+      "key": "makingOf",
+      "href": "https://www.bilibili.com/video/BV1SMwUeUEYL/"
+    },
+    {
+      "key": "bilibili",
+      "href": "https://www.bilibili.com/video/BV1EiCYY6Ec4/"
+    }
+  ],
+  "video": {
+    "bvid": "BV1EiCYY6Ec4",
+    "cid": "27528399254"
+  },
+  "order": 0
+}

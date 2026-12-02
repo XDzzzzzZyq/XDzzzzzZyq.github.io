@@ -1,0 +1,28 @@
+{
+  "slug": "blender-patch",
+  "section": "tools",
+  "date": "2024-02-28",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp",
+    "02.webp"
+  ],
+  "stats": [
+    {
+      "key": "like",
+      "value": "129"
+    }
+  ],
+  "links": [
+    {
+      "key": "post",
+      "href": "https://www.bilibili.com/opus/903010564722130980"
+    },
+    {
+      "key": "issue",
+      "href": "https://projects.blender.org/blender/blender/issues/117101"
+    }
+  ],
+  "order": 15
+}

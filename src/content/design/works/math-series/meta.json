@@ -1,0 +1,40 @@
+{
+  "slug": "math-series",
+  "section": "graphic",
+  "date": "2025-05 — 2026-05",
+  "featured": true,
+  "cover": "01.webp",
+  "images": [
+    "01.webp",
+    "02.webp",
+    "03.webp",
+    "04.webp",
+    "05.webp",
+    "06.webp"
+  ],
+  "stats": [
+    {
+      "key": "pieces",
+      "value": "3"
+    },
+    {
+      "key": "like",
+      "value": "145 / 89 / 68"
+    }
+  ],
+  "links": [
+    {
+      "key": "ito",
+      "href": "https://www.bilibili.com/opus/1064447373085769729"
+    },
+    {
+      "key": "quadratic",
+      "href": "https://www.bilibili.com/opus/1198973264968286211"
+    },
+    {
+      "key": "urysohn",
+      "href": "https://www.bilibili.com/opus/1199323558196543488"
+    }
+  ],
+  "order": 18
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Procedural Memphis",
+  "subtitle": "EXC#1 CM · P6",
+  "summary": "Memphis style in 3D, generated entirely procedurally before geometry nodes existed.",
+  "tags": [
+    "EXC",
+    "Memphis",
+    "Sverchok",
+    "AnimationNodes"
+  ],
+  "body": [
+    "Finished 2021-09-21.",
+    "Big thanks to @{小言_GAN} and @{崩_en} for pulling me into a CM collaboration for EXC, where I tried Memphis style in 3D and motion. Made with AE + Blender; Blender had no geometry nodes back then, so every model and 3D animation was generated procedurally with Sverchok and Animation Nodes, while 2D animation and compositing happened in AE. A very interesting piece of work."
+  ],
+  "links": {
+    "bilibili": "Bilibili"
+  }
+}

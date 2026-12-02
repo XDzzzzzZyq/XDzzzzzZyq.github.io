@@ -1,0 +1,31 @@
+{
+  "slug": "exc2-cm2-p2",
+  "section": "motion",
+  "date": "2023-11-11",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "play",
+      "value": "4,327"
+    },
+    {
+      "key": "length",
+      "value": "0:24"
+    }
+  ],
+  "links": [
+    {
+      "key": "bilibili",
+      "href": "https://www.bilibili.com/video/BV1jg4y1Q71m/"
+    }
+  ],
+  "video": {
+    "bvid": "BV1jg4y1Q71m",
+    "cid": "1328935845"
+  },
+  "order": 6
+}

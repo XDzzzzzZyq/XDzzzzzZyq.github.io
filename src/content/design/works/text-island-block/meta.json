@@ -1,0 +1,34 @@
+{
+  "slug": "text-island-block",
+  "section": "tools",
+  "date": "2023-08-08",
+  "featured": true,
+  "cover": "01.webp",
+  "images": [
+    "01.webp",
+    "02.webp",
+    "03.webp",
+    "04.webp"
+  ],
+  "stats": [
+    {
+      "key": "like",
+      "value": "368"
+    },
+    {
+      "key": "view",
+      "value": "6,432"
+    }
+  ],
+  "links": [
+    {
+      "key": "article",
+      "href": "https://www.bilibili.com/read/cv25600334/"
+    },
+    {
+      "key": "post",
+      "href": "https://www.bilibili.com/opus/827378402526756871"
+    }
+  ],
+  "order": 12
+}

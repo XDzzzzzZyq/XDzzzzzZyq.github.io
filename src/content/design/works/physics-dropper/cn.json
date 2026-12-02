@@ -1,0 +1,16 @@
+{
+  "title": "物理排布脚本",
+  "subtitle": "Blender addon",
+  "summary": "不想花两美元买现成插件，于是自己写了个简陋版物理掉落排布脚本。",
+  "tags": [
+    "Blender",
+    "Python",
+    "addon"
+  ],
+  "body": [
+    "**前几天看到的脚本觉得很方便：**https://blendermarket.com/products/physics-dropper 但是要2刀，所以本着宁可自己写也不多花一分钱的精神试着写了个简陋版物理排布脚本  大致功能：设置掉落物和容器的属性、开始&结束掉落并应用变换、打组   差不多算是从0开始研究了一下addon的开发，发现blender的脚本写起来绝对比ae要方便100倍，门槛超级低而且教程和文档还多，调试起来也很方便。难度甚至可以跟ae表达式相类比"
+  ],
+  "links": {
+    "post": "动态"
+  }
+}

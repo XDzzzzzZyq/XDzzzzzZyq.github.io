@@ -1,0 +1,31 @@
+{
+  "slug": "procedural-memphis",
+  "section": "motion",
+  "date": "2023-11-11",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "play",
+      "value": "1,992"
+    },
+    {
+      "key": "length",
+      "value": "0:05"
+    }
+  ],
+  "links": [
+    {
+      "key": "bilibili",
+      "href": "https://www.bilibili.com/video/BV14Q4y187J8/"
+    }
+  ],
+  "video": {
+    "bvid": "BV14Q4y187J8",
+    "cid": "1328924461"
+  },
+  "order": 9
+}

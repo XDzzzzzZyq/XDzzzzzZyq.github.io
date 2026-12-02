@@ -30,8 +30,8 @@ Internationalization (i18n)
 
 Markdown project details
 - Each project has its own markdown body at
-  `src/content/projects/en/<slug>.md` and `src/content/projects/cn/<slug>.md`.
-  The slug MUST match `slug` in `src/data/projects.json`.
+  `src/content/projects/<slug>/en.md` and `src/content/projects/<slug>/cn.md`.
+  The folder name MUST match `slug` in its `meta.json`.
 - A slug is missing a language file? The detail page falls back to the other
   language silently — do not crash.
 - English detail pages live at `/research/<slug>/`.
@@ -43,7 +43,7 @@ Markdown project details
 
 Search overlay
 - Lives in `src/components/SearchOverlay.astro` and `src/scripts/search.ts`.
-- Index is built from `src/data/projects.json` (title, summary, tags, status).
+- Index is built from each project's `meta.json` (title, summary, tags, status).
 - Scoring: lower-cased substring match (highest), then subsequence match
   (typo tolerance). Weights: title × 3, tags × 1.4, summary × 0.6,
   status × 0.4. Top 10 results.
@@ -55,4 +55,4 @@ Search overlay
 Project list rendering
 - Project list containers MUST have `data-project-list="<category>"` where
   category is one of: `research`, `personal`. Both lists are driven by the
-  same JSON file; the entry's `category` field picks the list.
+  project metadata files; each entry's `category` field picks the list.

@@ -23,22 +23,22 @@ Content structure
   src/data/works.ts) — plus the About panel. Each section has its own page and
   each work its own detail page.
 - Prefer cards or panels for works and tools with thumbnails, tags, and links.
-- Work metadata lives in src/data/works.ts, including an optional video
+- Work metadata lives in src/content/design/works/<slug>/meta.json, including an optional video
   ({ bvid, cid }) that renders a Bilibili player iframe.
-- Work images are hosted locally under public/design/assets/, not hotlinked.
+- Work images live in each work folder's images/ directory, not hotlinked.
 - Pages show the originals. The one exception is the hub's section strip, whose
-  covers are drawn a few dozen pixels wide: those go through derived(src, "sm"),
-  a 640px copy that scripts/thumbs.mjs (run by predev and prebuild) writes into
-  the gitignored public/design/derived/sm/. Do not reach for derived() anywhere
-  else — the work cards, the detail stack and the lightbox all want full size.
+  covers are drawn a few dozen pixels wide: use `work.thumbnail`, a 640px copy
+  that scripts/thumbs.mjs (run by predev and prebuild) writes into the
+  gitignored public/design/derived/sm/. The work cards, detail stack, and
+  lightbox use full size originals.
 - Displayed images opt into the zoom overlay through data-lightbox; the overlay
   itself lives in src/layouts/DesignLayout.astro and src/scripts/lightbox.ts.
 
 Known traps
 - Animated webp is the heaviest thing in the portfolio and resizing barely dents
   it — the frame count is the cost, not the frame size. thumbs.mjs freezes it to
-  frame one, which is fine for a strip thumbnail but means derived() must never
-  stand in for a place where the motion is meant to play.
+  frame one, which is fine for a strip thumbnail but must not replace the
+  original where the motion is meant to play.
 - Do not build the work wall with CSS multi-column. Safari stops repainting
   column fragments while a composited animation runs inside the container, so
   cards vanish during hover. The wall is a real grid with hand-dealt columns

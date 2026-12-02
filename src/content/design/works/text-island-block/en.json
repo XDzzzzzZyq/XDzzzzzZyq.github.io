@@ -1,0 +1,19 @@
+{
+  "title": "Text Island Block",
+  "subtitle": "AE plug-in",
+  "summary": "An AE plug-in that grows blocks from text strokes, with extrusion, offset and random exclusion.",
+  "tags": [
+    "AE plug-in",
+    "C++",
+    "Text animation"
+  ],
+  "body": [
+    "After a year of C++ I came back to AE plug-in development and it felt much smoother. Scripts that split text into strokes exist, but nothing that generates shapes from those strokes, so I wrote a small plug-in that puts a block under every stroke.",
+    "**Features:** adjustable block colour, blocks-only display, skipping previous effects, hollowing out the counters inside strokes; random extrusion (extruding along two axes rather than scaling), random offset, and excluding blocks in order or at random.",
+    "Full walkthrough, examples and download are in the article."
+  ],
+  "links": {
+    "article": "Article",
+    "post": "Post"
+  }
+}

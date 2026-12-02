@@ -25,8 +25,8 @@ Then read the relevant focused instruction file before editing:
 - Astro 5 + TypeScript, static output, no SSR.
 - Source lives in `src/`. Compiled HTML/CSS/JS is emitted to `dist/`.
 - Preserve stable URLs for `/`, `/design/`, and `/research/`.
-- Shared assets live under `public/res/`; research cover images live under
-  `public/research/assets/`.
+- Shared assets live under `public/res/`; project images live beside each
+  project's content in `src/content/`.
 - Prefer Astro components, CSS variables, and page-scoped client scripts.
 
 ## Visual Layer System
@@ -57,11 +57,11 @@ The `/research/` area is a small content app:
   are at `/research/`; Chinese pages are at `/research/cn/`. `?lang=cn`
   still redirects for compatibility.
 - **Markdown project details.** Long-form content lives at
-  `src/content/projects/en/<slug>.md` and `src/content/projects/cn/<slug>.md`.
+  `src/content/projects/<slug>/en.md` and `cn.md`, alongside `meta.json` and `assets/`.
   Astro renders them at build time. Detail URLs are `/research/<slug>/` and
   `/research/cn/<slug>/`.
 - **Search overlay.** A Cmd+K / `/` floating search built on
-  `src/scripts/search.ts`, indexed from `src/data/projects.json`.
+  `src/scripts/search.ts`, indexed from the project folders' `meta.json` files.
 - **Translate skill.** `.opencode/skills/translate/SKILL.md` keeps EN↔CN
   dictionaries and markdown bodies in sync.
 
@@ -72,13 +72,13 @@ The `/design/` area is a portfolio that opens with its own intro:
 - **i18n.** Dictionaries live in `src/content/design/{cn,en}.json` with helpers
   in `src/lib/design.ts`. Design is Chinese-first — `/design/` is CN and
   `/design/en/` is EN, the opposite of `/research/`.
-- **Work data.** `src/data/works.ts` carries every work: section, slug, cover,
-  images and an optional `video` (`bvid` + `cid`) that renders a Bilibili
-  player. Images are hosted locally under `public/design/assets/`.
+- **Work data.** `src/content/design/works/<slug>/` holds each work's metadata,
+  bilingual copy, image names, and originals. `src/data/works.ts` loads the
+  folders; optional `video` (`bvid` + `cid`) renders a Bilibili player.
 - **Hub thumbnails.** `scripts/thumbs.mjs`, wired to `predev` and `prebuild`,
   writes a 640px copy of each asset into `public/design/derived/sm/`, which is
-  gitignored. Only the hub's section strip uses it, through `derived()` in
-  `src/lib/design.ts`. Every other image on the site is the original.
+  gitignored. Only the hub's section strip uses it, through `work.thumbnail`.
+  Every other image on the site is the original.
 - **Cover intro.** `/design/` opens on a full-screen cover (`.design-splash`)
   holding the same mark as the home page, which collapses into a band while the
   nav, the section title and the background marks arrive.

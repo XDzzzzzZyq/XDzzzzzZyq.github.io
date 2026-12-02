@@ -1,0 +1,40 @@
+{
+  "slug": "typesetting-series",
+  "section": "graphic",
+  "date": "2021-08 — 2021-11",
+  "featured": true,
+  "cover": "01.webp",
+  "images": [
+    "01.webp",
+    "02.webp",
+    "03.webp",
+    "04.webp",
+    "05.webp",
+    "06.webp"
+  ],
+  "stats": [
+    {
+      "key": "pieces",
+      "value": "6"
+    },
+    {
+      "key": "like",
+      "value": "124 / 115 / 77"
+    }
+  ],
+  "links": [
+    {
+      "key": "mood",
+      "href": "https://www.bilibili.com/opus/589485700196842860"
+    },
+    {
+      "key": "must",
+      "href": "https://www.bilibili.com/opus/581817684627394021"
+    },
+    {
+      "key": "today",
+      "href": "https://www.bilibili.com/opus/559848385745304617"
+    }
+  ],
+  "order": 21
+}

@@ -28,9 +28,9 @@ npm run preview
 
 ## Content
 
-- Project metadata: `src/data/projects.json`
-- Project bodies: `src/content/projects/en/<slug>.md` and `src/content/projects/cn/<slug>.md`
+- Research projects: `src/content/projects/<slug>/` (`meta.json`, `en.md`, `cn.md`, `assets/`)
+- Design works: `src/content/design/works/<slug>/` (`meta.json`, `en.json`, `cn.json`, `image-names.json`, `images/`)
 - UI strings: `src/content/i18n/en.json` and `src/content/i18n/cn.json`
 - Publications: `src/data/publications.json`
 - Shared assets: `public/res/`
-- Research cover images: `public/research/assets/`
+- Design hub thumbnails: generated in `public/design/derived/sm/` by `npm run thumbs`

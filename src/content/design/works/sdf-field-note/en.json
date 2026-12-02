@@ -1,0 +1,19 @@
+{
+  "title": "Building and Storing SDFs in OpenGL",
+  "subtitle": "Graphics notes",
+  "summary": "Storing a signed distance field in a 3D array and estimating any point with trilinear interpolation.",
+  "tags": [
+    "Graphics",
+    "OpenGL",
+    "Notes"
+  ],
+  "body": [
+    "Besides storing a mesh explicitly, geometry can be stored implicitly as the shortest signed distance from any point in space to the surface — a signed distance field.",
+    "In practice, for compute and memory reasons, the field is usually kept in a 3D array and any point is estimated quickly with trilinear interpolation.",
+    "Full derivation and implementation are in the article."
+  ],
+  "links": {
+    "article": "Article",
+    "post": "Post"
+  }
+}

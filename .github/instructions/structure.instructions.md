@@ -14,10 +14,10 @@ Suggested directory structure
 - src/scripts/ for client-only utilities (nav, animations, search).
 - src/layouts/ and src/components/ for Astro templates.
 - src/content/i18n/<lang>.json for UI string dictionaries.
-- src/data/projects.json for the project registry.
-- src/content/projects/en/<slug>.md and cn/<slug>.md for long-form bodies.
+- src/content/projects/<slug>/ for research metadata, bilingual bodies, and assets.
+- src/content/design/works/<slug>/ for design metadata, bilingual copy, and images.
 - public/res/ for shared static assets.
-- public/research/assets/ for research cover images.
+- public/design/derived/sm/ for generated design hub thumbnails.
 - .opencode/skills/ for project-local opencode skills (e.g. translate).
 
 Visual layer system
@@ -34,13 +34,14 @@ Rules
 - Avoid deep nesting; prefer clarity over brevity.
 - Use data- attributes for JS hooks if class names change frequently.
 - When adding a new project, you must:
-  1. Add an entry to `src/data/projects.json` with a unique `slug`.
-  2. Create `src/content/projects/en/<slug>.md` (English, required).
-  3. Create `src/content/projects/cn/<slug>.md` (Chinese, required for parity).
-  4. Make sure every UI string referenced in templates has a value in every
+  1. Create `src/content/projects/<slug>/meta.json` with a unique `slug` and `order`.
+  2. Create `src/content/projects/<slug>/en.md` (English, required).
+  3. Create `src/content/projects/<slug>/cn.md` (Chinese, required for parity).
+  4. Put the cover and other project images under that folder's `assets/`.
+  5. Make sure every UI string referenced in templates has a value in every
      `src/content/i18n/<lang>.json` file.
 - Project list containers carry `data-project-list="<category>"` (currently
-  `research` or `personal`). The single source of truth is `src/data/projects.json`.
+  `research` or `personal`). The source of truth is the project folders' `meta.json` files.
 - Language switching uses `/research/` vs `/research/cn/` paths. `?lang=`
   remains a compatibility redirect only.
 - Detail page language is selected by the URL path, with a cross-language

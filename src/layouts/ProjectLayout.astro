@@ -3,7 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import ResearchNav from "../components/ResearchNav.astro";
 import SearchOverlay from "../components/SearchOverlay.astro";
 import { getDict, htmlLang, researchHomeHref, type Lang } from "../lib/i18n";
-import { coverUrl, getProject, localizeProject, renderProjectBody } from "../lib/projects";
+import { getProject, localizeProject, renderProjectBody } from "../lib/projects";
 import "../styles/research.css";
 
 type Props = {
@@ -72,7 +72,7 @@ const linkLabels: Record<string, string> = {
                   {text.tags.map((tag) => <li>{tag}</li>)}
                 </ul>
               )}
-              <img class="detail-cover" src={coverUrl(project.coverImage)} alt={text.coverAlt || `${text.title} cover image`} />
+              <img class="detail-cover" src={project.coverImage} alt={text.coverAlt || `${text.title} cover image`} />
             </section>
             {text.abstract && (
               <section class="detail-panel" data-reveal>

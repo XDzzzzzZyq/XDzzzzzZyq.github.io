@@ -1,12 +1,11 @@
 /**
  * Thumbnail builder for the /design/ hub.
  *
- * Originals live in public/design/assets/ and are the only files kept in git.
+ * Originals live beside each work's metadata in src/content/design/works/.
  * Every page shows those originals — the one exception is the section strip on
  * the hub, where three covers are drawn a few dozen pixels wide and pulling
  * megabytes for them is pure waste. This script writes a small copy of each
- * asset to public/design/derived/sm/ under the same relative path, so a page
- * can reach one by prefix alone (see `derived()` in src/lib/design.ts).
+ * asset to public/design/derived/sm/<slug>/ under the same filename.
  *
  * Animated webp is frozen to its first frame here. Frame count, not frame size,
  * is what makes those files heavy — resizing alone barely dents them — and a
@@ -22,7 +21,7 @@ import path from "node:path";
 // sharp arrives with Astro's image service rather than as a direct dependency.
 const sharp = createRequire(import.meta.url)("sharp");
 
-const SOURCE_ROOT = "public/design/assets";
+const SOURCE_ROOT = "src/content/design/works";
 const OUT_ROOT = "public/design/derived";
 
 /**
@@ -59,7 +58,7 @@ let outBytes = 0;
 const sources = (await walk(SOURCE_ROOT)).sort();
 
 for (const source of sources) {
-  const rel = path.relative(SOURCE_ROOT, source);
+  const rel = path.relative(SOURCE_ROOT, source).replace(`${path.sep}images${path.sep}`, path.sep);
   const stats = await stat(source);
   sourceBytes += stats.size;
 

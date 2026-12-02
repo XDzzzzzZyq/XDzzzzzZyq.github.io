@@ -1,0 +1,38 @@
+{
+  "slug": "daydreaming",
+  "section": "graphic",
+  "date": "2022-10 — 2024-04",
+  "featured": true,
+  "cover": "01.webp",
+  "images": [
+    "01.webp",
+    "02.webp",
+    "03.webp",
+    "04.webp",
+    "05.webp",
+    "06.webp",
+    "07.webp",
+    "08.webp"
+  ],
+  "stats": [
+    {
+      "key": "like",
+      "value": "76"
+    },
+    {
+      "key": "view",
+      "value": "2,662"
+    }
+  ],
+  "links": [
+    {
+      "key": "article",
+      "href": "https://www.bilibili.com/read/cv34175530/"
+    },
+    {
+      "key": "dreamPost",
+      "href": "https://www.bilibili.com/opus/714226608805773330"
+    }
+  ],
+  "order": 19
+}

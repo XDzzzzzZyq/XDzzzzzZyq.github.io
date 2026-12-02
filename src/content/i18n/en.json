@@ -47,9 +47,9 @@
   },
   "projects": {
     "title": "Research",
-    "description": "Project panels are generated at build time from <code>src/data/projects.json</code>. Each entry opens a dedicated detail page.",
+    "description": "Browse research and personal projects. Each entry opens a dedicated detail page.",
     "loading": "Loading projects...",
-    "loadError": "Projects could not be loaded. Check src/data/projects.json.",
+    "loadError": "Projects could not be loaded.",
     "empty": "No {category} projects yet."
   },
   "personalProjects": {
@@ -78,7 +78,7 @@
   },
   "detail": {
     "notFoundTitle": "Project not found",
-    "notFoundMessage": "The project slug does not match an entry in src/data/projects.json.",
+    "notFoundMessage": "This project could not be found.",
     "backButton": "Back to projects",
     "abstract": "Abstract",
     "details": "Details",

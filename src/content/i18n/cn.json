@@ -47,9 +47,9 @@
   },
   "projects": {
     "title": "研究项目",
-    "description": "项目面板在构建时由 <code>src/data/projects.json</code> 生成，每个项目有独立详情页。",
+    "description": "浏览研究与个人项目。每个项目都有独立详情页。",
     "loading": "正在加载项目...",
-    "loadError": "项目加载失败，请检查 src/data/projects.json。",
+    "loadError": "项目加载失败。",
     "empty": "暂无 {category} 项目。"
   },
   "personalProjects": {
@@ -78,7 +78,7 @@
   },
   "detail": {
     "notFoundTitle": "未找到项目",
-    "notFoundMessage": "项目 slug 与 src/data/projects.json 中任何条目都不匹配。",
+    "notFoundMessage": "未找到该项目。",
     "backButton": "返回项目列表",
     "abstract": "摘要",
     "details": "详情",

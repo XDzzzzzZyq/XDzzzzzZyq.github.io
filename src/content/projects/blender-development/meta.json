@@ -1,0 +1,50 @@
+{
+  "slug": "blender-development",
+  "enable": true,
+  "category": "personal",
+  "title": "Blender Development",
+  "titleCn": "Blender 开发",
+  "year": "2024-Now",
+  "status": "Individual Contributor",
+  "statusCn": "个人贡献者",
+  "affiliation": "Blender",
+  "affiliationCn": "Blender",
+  "summary": "Upstream contributions to Blender's curve sculpting and geometry editing pipeline: interpolated curve radius initialization, and multi-point selection with slider control for curve mapping. 5 pull requests accepted.",
+  "summaryCn": "向 Blender 上游贡献曲线雕刻与几何编辑管线：曲线半径的插值式初始化，以及曲线映射的多点选择与滑块控制。5 个 pull request 已合入官方仓库。",
+  "abstract": "Blender initialized newly sculpted hair curves from fixed values, so a groom did not inherit the radius and other vertex attributes of the geometry it was grown among. This contribution to the curve sculpting and geometry editing pipeline interpolates those attributes from neighbouring existing curves instead, and carries the change through the user interface and the user-facing documentation, including its Chinese translation. A second thread of work targets curve mapping: a long-standing interaction issue was fixed, and multi-point selection with slider control was added across all curve-mapping operations. Five pull requests have been accepted into the official repository. In a codebase of this size the work is dominated by reading rather than writing: each change has to follow established conventions, thread through both the data layer and the interface, and clear public review before it lands.",
+  "abstractCn": "Blender 中新雕刻的毛发曲线以固定值初始化，因此不会继承其所生长环境中已有几何的半径等顶点属性。本项贡献面向曲线雕刻与几何编辑管线，改为从邻近已有曲线插值这些属性，并将改动贯穿到用户界面与面向用户的文档（含中文翻译）。另一条工作线针对曲线映射：修复了一处由来已久的交互问题，并为所有曲线映射操作新增多点选择与滑块控制。目前已有 5 个 pull request 合入官方仓库。在这样体量的代码库中，工作的主体是读代码而非写代码：每个改动都要遵循既有约定、贯穿数据层与界面层，并通过公开评审才能合入。",
+  "coverImage": "assets/geometric-systems.svg",
+  "coverAlt": "Geometric shapes and cyan circle on a warm grid background.",
+  "coverAltCn": "几何形状与青色圆点，置于暖色网格背景上。",
+  "tags": [
+    "Blender",
+    "C++",
+    "Open Source",
+    "Curve Sculpting",
+    "UI"
+  ],
+  "tagsCn": [
+    "Blender",
+    "C++",
+    "开源贡献",
+    "曲线雕刻",
+    "界面开发"
+  ],
+  "links": {
+    "github": "",
+    "website": "https://projects.blender.org/Zyq-XDz/.profile/src/branch/main/reports/reports.md",
+    "arxiv": "",
+    "publication": ""
+  },
+  "details": [
+    "Implemented curve radius initialization and interpolation in the curve sculpting pipeline, with UI integration and documentation.",
+    "Fixed a long-standing curve-mapping interaction issue and added multi-point selection with slider control across all curve-mapping operations.",
+    "5 pull requests accepted into the official Blender repository."
+  ],
+  "detailsCn": [
+    "在曲线雕刻管线中实现了曲线半径初始化与插值，并完成界面集成与文档。",
+    "修复了一处由来已久的曲线映射交互问题，并为所有曲线映射操作新增多点选择与滑块控制。",
+    "5 个 pull request 已合入 Blender 官方仓库。"
+  ],
+  "order": 6
+}

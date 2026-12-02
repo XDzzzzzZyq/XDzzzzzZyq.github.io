@@ -4,7 +4,7 @@ import { glob } from "astro/loaders";
 const projects = defineCollection({
   loader: glob({
     base: "./src/content/projects",
-    pattern: "**/*.md",
+    pattern: "*/{en,cn}.md",
     generateId: ({ entry }) => entry.replace(/\.md$/, ""),
   }),
   schema: z.object({

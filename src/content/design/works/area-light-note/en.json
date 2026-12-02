@@ -1,0 +1,19 @@
+{
+  "title": "Real-time Area Lights",
+  "subtitle": "Graphics notes · LTC derivation",
+  "summary": "Point and directional lights are easy; a continuous emitting surface needs a cleverer real-time solution.",
+  "tags": [
+    "Graphics",
+    "OpenGL",
+    "Notes"
+  ],
+  "body": [
+    "Point, directional and spot lights are relatively easy because the source is a point or the direction is constant; an area light emits from a continuous surface, so it needs a fundamentally different approach.",
+    "Offline renderers can brute-force it with path tracing (Monte Carlo integration); real time needs something cleverer. This note reproduces and derives the real-time area light solution based on LTC (Linear Transformed Cosines).",
+    "The full derivation is in the article."
+  ],
+  "links": {
+    "article": "Article",
+    "post": "Post"
+  }
+}

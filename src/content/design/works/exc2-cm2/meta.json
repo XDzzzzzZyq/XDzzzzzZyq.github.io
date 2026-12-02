@@ -1,0 +1,31 @@
+{
+  "slug": "exc2-cm2",
+  "section": "motion",
+  "date": "2023-06-16",
+  "featured": false,
+  "cover": "01.webp",
+  "images": [
+    "01.webp"
+  ],
+  "stats": [
+    {
+      "key": "play",
+      "value": "6,002"
+    },
+    {
+      "key": "length",
+      "value": "0:47"
+    }
+  ],
+  "links": [
+    {
+      "key": "bilibili",
+      "href": "https://www.bilibili.com/video/BV1zV4y1m7SM/"
+    }
+  ],
+  "video": {
+    "bvid": "BV1zV4y1m7SM",
+    "cid": "1164990416"
+  },
+  "order": 5
+}
