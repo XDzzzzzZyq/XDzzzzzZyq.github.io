@@ -5,40 +5,39 @@ lang: en
 
 ## Overview
 
-A long-term personal project: build a **real-time rendering engine** from
-scratch in C++ and modern OpenGL, with physically based shading,
-high-quality shadowing, signed distance fields, and real-time global
-illumination. Over more than four years, the codebase grew past
-**30,000 lines of C++/OpenGL** across **600+ commits**, alongside study of
-**30+ foundational and state-of-the-art graphics papers** — including
-reproductions of **3 SIGGRAPH works**.
+This independent renderer began in 2022 as a way to learn graphics through
+implementation. Written in C++ and OpenGL, it brings shading experiments,
+scene controls, and shader editing into one interactive application.
 
-## Method
+The work covers physically based materials, environment and area lighting,
+high-quality shadowing, signed distance fields, and spatio-temporal denoising.
+It is the earlier OpenGL project in a continuing renderer-development effort;
+[Neurus](/research/neurus/) is the separate Vulkan renderer and editor.
 
-- **Physically based rendering.** Cook–Torrance BRDF, energy-conserving
-  diffuse + specular, proper tone mapping.
-- **High-quality shadowing.** Cascaded and PCF/PCSS soft shadow
-  techniques.
-- **Signed distance fields.** SDF-based geometry and ray marching for
-  implicit surfaces.
-- **Spatio-temporal denoising.** Temporal accumulation combined with
-  edge-aware spatial filters to keep noise low at low sample counts.
-- **Real-time global illumination.** Light-probe and reflective-shadow-map
-  style approaches, plus screen-space contributions.
+## Materials and lighting
 
-## What was reproduced
+Material experiments examine diffuse and specular responses under environment
+lighting. The scene below combines a reflective Suzanne model, a torus, and a
+sphere with an outdoor environment.
 
-- Three SIGGRAPH works, each reduced to a runnable scene inside the
-  custom engine.
-- Several smaller papers on BRDFs, samplers, and denoising.
+![Reflective materials in the OpenGL renderer under an outdoor environment](./assets/materials.webp)
 
-## Skills built
+Area-light experiments explore how the light's extent and placement affect
+illumination and shadow softness. The supplied scene uses a tilted grid and a
+torus to make those effects visible on the ground plane.
 
-- Advanced C++ and modern OpenGL for real-time graphics systems.
-- GPU architecture, high-performance computing, and shader programming.
-- The discipline of building a real engine over years, not a demo over
-  weekends.
+![Area-light experiment with a tilted grid and torus casting shadows onto a plane](./assets/area_light.png)
+
+## Interactive development
+
+The renderer includes a GLSL editor, a viewport, a scene outliner, and
+parameter controls. Shaders and scene settings can be adjusted while
+inspecting the resulting image, supporting repeated experiments with
+materials, lighting, and filtering.
+
+![OpenGL renderer interface with GLSL code, a rendered scene, an outliner, and lighting controls](./assets/editor.webp)
 
 ## Repository
 
-[github.com/XDzzzzzZyq/OpengL](https://github.com/XDzzzzzZyq/OpengL)
+[Source code](https://github.com/XDzzzzzZyq/OpengL) ·
+[Project website](https://xdzzzzzzyq.github.io/OpengL/)

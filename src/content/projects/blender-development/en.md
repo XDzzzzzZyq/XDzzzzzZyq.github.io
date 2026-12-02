@@ -5,7 +5,7 @@ lang: en
 
 ## Overview
 
-Ongoing upstream contribution to **Blender**, working alongside its maintainers
+From February 2024 to March 2026, contributed upstream to **Blender**, working alongside its maintainers
 inside a production, mid-to-large C++ codebase. The work centers on the **curve
 sculpting and geometry editing** pipeline, plus a handful of bug fixes to
 material and curve-mapping interactions. **Five pull requests** have been

@@ -28,6 +28,7 @@ export type ProjectRecord = {
   abstract?: string;
   abstractCn?: string;
   coverImage: string;
+  thumbnail: string;
   coverAlt?: string;
   coverAltCn?: string;
   tags: string[];
@@ -82,7 +83,7 @@ export type SearchProjectRecord = SearchProject & {
 const projectFiles = import.meta.glob("../content/projects/*/meta.json", {
   eager: true,
   import: "default",
-}) as Record<string, ProjectRecord>;
+}) as Record<string, Omit<ProjectRecord, "thumbnail">>;
 const assetUrls = import.meta.glob("../content/projects/*/assets/*", {
   eager: true,
   query: "?url",
@@ -95,7 +96,11 @@ const projects = Object.values(projectFiles)
     const path = `../content/projects/${project.slug}/${project.coverImage}`;
     const coverImage = assetUrls[path];
     if (!coverImage) throw new Error(`Missing research cover: ${path}`);
-    return { ...project, coverImage };
+    return {
+      ...project,
+      coverImage,
+      thumbnail: `/research/derived/sm/${project.slug}/cover.webp`,
+    };
   });
 
 const pickLocalized = (lang: Lang, en: string, cn?: string): string =>

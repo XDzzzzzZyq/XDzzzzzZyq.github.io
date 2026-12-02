@@ -27,6 +27,28 @@ lang: cn
 - 学习如何优化算子以达到高吞吐的 GPU 性能；
 - 为后续在 GPU 上结合深度学习与经典 CV 的工作打下基础。
 
+## 可视化示例
+
+![灰度建筑原图与四种二值边缘图输出](./assets/figure1.png)
+
+*图 1. 建筑图像处理：灰度输入与四种二值边缘图输出。*
+
+![四种二值形状在四个面板中逐步细化](./assets/figure2.png)
+
+*图 2. 二值形状的形态学细化。*
+
+![二值电路板线路及三种细化结果](./assets/figure3.png)
+
+*图 3. 电路板线路的细化示例。*
+
+![灰度人像与三种二值图像处理输出](./assets/figure4.png)
+
+*图 4. 灰度人像的二值处理示例，展示保留纹理与对比度的变化。*
+
+![同一人像以三种不同点阵呈现的半色调结果](./assets/figure5.png)
+
+*图 5. 抖动示例：通过二值点阵表现灰度层次。*
+
 ## 仓库
 
 [github.com/XDzzzzzZyq/cuda-vision](https://github.com/XDzzzzzZyq/cuda-vision)

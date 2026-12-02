@@ -5,6 +5,7 @@ dep/
 node_modules/
 dist/
 .astro/
-# Downscaled copies of public/design/assets/, rebuilt by scripts/thumbs.mjs.
+# Generated thumbnails, rebuilt from project assets by npm run thumbs.
 public/design/derived/
+public/research/derived/
 .DS_Store

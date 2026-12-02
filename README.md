@@ -34,3 +34,5 @@ npm run preview
 - Publications: `src/data/publications.json`
 - Shared assets: `public/res/`
 - Design hub thumbnails: generated in `public/design/derived/sm/` by `npm run thumbs`
+- Research list thumbnails: generated in `public/research/derived/sm/<slug>/cover.webp`
+  from each project's `coverImage` by `npm run thumbs` (or `npm run thumbs:research`)

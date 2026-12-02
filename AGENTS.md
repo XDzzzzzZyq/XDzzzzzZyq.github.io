@@ -62,6 +62,10 @@ The `/research/` area is a small content app:
   `/research/cn/<slug>/`.
 - **Search overlay.** A Cmd+K / `/` floating search built on
   `src/scripts/search.ts`, indexed from the project folders' `meta.json` files.
+- **Thumbnails.** `scripts/research-thumbs.mjs` generates a WebP preview from
+  each project's `coverImage` into the gitignored `public/research/derived/sm/`.
+  Lists use the preview; detail pages use the original. `npm run thumbs`
+  generates both design and research thumbnails before dev and build.
 - **Translate skill.** `.opencode/skills/translate/SKILL.md` keeps EN↔CN
   dictionaries and markdown bodies in sync.
 

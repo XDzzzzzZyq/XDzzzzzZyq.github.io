@@ -18,6 +18,7 @@ Suggested directory structure
 - src/content/design/works/<slug>/ for design metadata, bilingual copy, and images.
 - public/res/ for shared static assets.
 - public/design/derived/sm/ for generated design hub thumbnails.
+- public/research/derived/sm/ for generated research list thumbnails.
 - .opencode/skills/ for project-local opencode skills (e.g. translate).
 
 Visual layer system

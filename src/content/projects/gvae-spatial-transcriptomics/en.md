@@ -79,6 +79,14 @@ attention layer whose weights come from the distance matrix.*
   neighbours, which is what allows a cell-level model to be reused on joint
   cell-molecule graphs.
 
+![PinFuse molecule reassignment for CEACAM5 and LYZ, source-cell-type assignment fractions, and comparison with the nearest-cell baseline](./assets/figure2.png)
+
+*Figure 2. Extracellular molecule reassignment. The upper panels show inferred
+source cells and predicted expression for CEACAM5 and LYZ in two regions of
+interest. The lower panels summarize per-gene assignment fractions by source
+cell type, cell and marker-molecule counts, and differences from the nearest-cell
+baseline.*
+
 ## Publication
 
 Submitted to RECOMB 2027. Code, documentation, and reproduction configurations:
