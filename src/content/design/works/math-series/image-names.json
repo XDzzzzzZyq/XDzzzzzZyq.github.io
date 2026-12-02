@@ -1,18 +1,22 @@
 {
   "en": {
-    "01": "Itô-isometry (light)",
-    "02": "Itô-isometry (dark)",
-    "03": "Urysohn's Lemma (light)",
-    "04": "Urysohn's Lemma (dark)",
-    "05": "Quadratic Variation (green)",
-    "06": "Quadratic Variation (purple)"
+    "1": "Itô-isometry (light)",
+    "2": "Itô-isometry (dark)",
+    "3": "Quadratic Variation (green)",
+    "4": "Quadratic Variation (purple)",
+    "5": "Urysohn’s Lemma (light)",
+    "6": "Urysohn’s Lemma (dark)",
+    "7": "Tangent Bundle (orange)",
+    "8": "Tangent Bundle (blue)"
   },
   "cn": {
-    "01": "Itô 等距（浅色）",
-    "02": "Itô 等距（深色）",
-    "03": "Urysohn 引理（浅色）",
-    "04": "Urysohn 引理（深色）",
-    "05": "二次变差（绿色）",
-    "06": "二次变差（紫色）"
+    "1": "Itô 等距（浅色）",
+    "2": "Itô 等距（深色）",
+    "3": "二次变差（绿色）",
+    "4": "二次变差（紫色）",
+    "5": "Urysohn 引理（浅色）",
+    "6": "Urysohn 引理（深色）",
+    "7": "切空间丛（橙色）",
+    "8": "切空间丛（蓝色）"
   }
 }

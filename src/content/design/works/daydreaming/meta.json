@@ -3,16 +3,24 @@
   "section": "graphic",
   "date": "2022-10 — 2024-04",
   "featured": true,
-  "cover": "01.webp",
+  "cover": "01-light-sleep/final.png",
   "images": [
-    "01.webp",
-    "02.webp",
-    "03.webp",
-    "04.webp",
-    "05.webp",
-    "06.webp",
-    "07.webp",
-    "08.webp"
+    "01-light-sleep/final.png",
+    "01-light-sleep/photo.jpg",
+    "02-order/final.png",
+    "02-order/photo.jpg",
+    "03-detachment/final.png",
+    "03-detachment/photo.jpg",
+    "04-descent/final.png",
+    "04-descent/photo.jpg",
+    "05-parade-1/final.png",
+    "05-parade-1/photo.jpg",
+    "06-parade-2/final.png",
+    "06-parade-2/photo.jpg",
+    "07-skipping-pe/final.png",
+    "07-skipping-pe/photo.jpg",
+    "08-laminar-flow/final.png",
+    "08-laminar-flow/photo.jpg"
   ],
   "stats": [
     {

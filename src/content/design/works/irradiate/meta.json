@@ -3,9 +3,15 @@
   "section": "motion",
   "date": "2023-07-23",
   "featured": true,
-  "cover": "01.webp",
+  "cover": "cover19.png",
   "images": [
-    "01.webp"
+    "cover2.png",
+    "cover5.png",
+    "cover8.png",
+    "cover10.png",
+    "cover13.png",
+    "cover14.png",
+    "cover19.png"
   ],
   "stats": [
     {

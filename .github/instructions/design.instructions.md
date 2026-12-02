@@ -26,6 +26,9 @@ Content structure
 - Work metadata lives in src/content/design/works/<slug>/meta.json, including an optional video
   ({ bvid, cid }) that renders a Bilibili player iframe.
 - Work images live in each work folder's images/ directory, not hotlinked.
+- Image paths may include numbered subfolders for series. Keep `images` in
+  metadata in the intended display order; caption keys in `image-names.json`
+  use the relative image path without its extension.
 - Pages show the originals. The one exception is the hub's section strip, whose
   covers are drawn a few dozen pixels wide: use `work.thumbnail`, a 640px copy
   that scripts/thumbs.mjs (run by predev and prebuild) writes into the

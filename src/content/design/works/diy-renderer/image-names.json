@@ -1,36 +1,16 @@
 {
   "en": {
-    "10": "Gray model test",
-    "11": "Layered triangles",
-    "12": "Lambertian diagram",
-    "13": "Material test",
-    "14": "Gray background version",
-    "15": "Implementation",
     "01": "Scene blockout",
     "02": "Tilted preview",
     "03": "View test",
     "04": "Lighting test",
-    "05": "Editor view",
-    "06": "Benchmark",
-    "07": "Bounding-box test",
-    "08": "Triangle set",
-    "09": "Z-buffer diagram"
+    "05": "Editor view"
   },
   "cn": {
-    "10": "灰模测试",
-    "11": "叠层三角",
-    "12": "漫反射图解",
-    "13": "材质测试",
-    "14": "灰背景版本",
-    "15": "代码实现",
     "01": "场景搭建",
     "02": "倾斜预览",
     "03": "视图测试",
     "04": "光照测试",
-    "05": "编辑器视角",
-    "06": "基准统计",
-    "07": "包围盒测试",
-    "08": "三角形集合",
-    "09": "Z 缓冲图解"
+    "05": "编辑器视角"
   }
 }

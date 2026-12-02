@@ -1,8 +1,20 @@
 {
-  "en": {
-    "01": "MG cover"
-  },
   "cn": {
-    "01": "MG 封面"
+    "cover2": "平行线与几何体",
+    "cover5": "向量与色块",
+    "cover8": "光线与曲面",
+    "cover10": "透视中的色彩序列",
+    "cover13": "半球与积分公式",
+    "cover14": "几何形体的纵向组合",
+    "cover19": "Irradiate — 封面"
+  },
+  "en": {
+    "cover2": "Parallel lines and geometric forms",
+    "cover5": "Vectors and color blocks",
+    "cover8": "Rays and a curved surface",
+    "cover10": "Color sequence in perspective",
+    "cover13": "Hemisphere and integral formula",
+    "cover14": "Vertical arrangement of geometric forms",
+    "cover19": "Irradiate — Cover"
   }
 }

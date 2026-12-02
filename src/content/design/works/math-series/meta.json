@@ -3,19 +3,21 @@
   "section": "graphic",
   "date": "2025-05 — 2026-05",
   "featured": true,
-  "cover": "01.webp",
+  "cover": "1.png",
   "images": [
-    "01.webp",
-    "02.webp",
-    "03.webp",
-    "04.webp",
-    "05.webp",
-    "06.webp"
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png",
+    "7.png",
+    "8.png"
   ],
   "stats": [
     {
       "key": "pieces",
-      "value": "3"
+      "value": "4"
     },
     {
       "key": "like",

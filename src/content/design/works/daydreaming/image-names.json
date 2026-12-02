@@ -1,22 +1,38 @@
 {
-  "en": {
-    "01": "Light Sleep",
-    "02": "Order",
-    "03": "Detachment",
-    "04": "Descent",
-    "05": "Parade A",
-    "06": "Parade B",
-    "07": "Skipping PE",
-    "08": "Laminar Flow"
-  },
   "cn": {
-    "01": "浅睡",
-    "02": "秩序",
-    "03": "抽离",
-    "04": "坠落",
-    "05": "游行 A",
-    "06": "游行 B",
-    "07": "逃掉体育",
-    "08": "层流"
+    "01-light-sleep/final": "#1 浅睡眠 — 成图",
+    "01-light-sleep/photo": "#1 浅睡眠 — 原始照片",
+    "02-order/final": "#2 秩序 — 成图",
+    "02-order/photo": "#2 秩序 — 原始照片",
+    "03-detachment/final": "#3 脱离 — 成图",
+    "03-detachment/photo": "#3 脱离 — 原始照片",
+    "04-descent/final": "#4 降临 — 成图",
+    "04-descent/photo": "#4 降临 — 原始照片",
+    "05-parade-1/final": "#5 巡游 - 1 — 成图",
+    "05-parade-1/photo": "#5 巡游 - 1 — 原始照片",
+    "06-parade-2/final": "#6 巡游 - 2 — 成图",
+    "06-parade-2/photo": "#6 巡游 - 2 — 原始照片",
+    "07-skipping-pe/final": "#7 不想上体育课 — 成图",
+    "07-skipping-pe/photo": "#7 不想上体育课 — 原始照片",
+    "08-laminar-flow/final": "#8 层流 — 成图",
+    "08-laminar-flow/photo": "#8 层流 — 原始照片"
+  },
+  "en": {
+    "01-light-sleep/final": "#1 Light Sleep — Final artwork",
+    "01-light-sleep/photo": "#1 Light Sleep — Source photo",
+    "02-order/final": "#2 Order — Final artwork",
+    "02-order/photo": "#2 Order — Source photo",
+    "03-detachment/final": "#3 Detachment — Final artwork",
+    "03-detachment/photo": "#3 Detachment — Source photo",
+    "04-descent/final": "#4 Descent — Final artwork",
+    "04-descent/photo": "#4 Descent — Source photo",
+    "05-parade-1/final": "#5 Parade - 1 — Final artwork",
+    "05-parade-1/photo": "#5 Parade - 1 — Source photo",
+    "06-parade-2/final": "#6 Parade - 2 — Final artwork",
+    "06-parade-2/photo": "#6 Parade - 2 — Source photo",
+    "07-skipping-pe/final": "#7 Skipping PE — Final artwork",
+    "07-skipping-pe/photo": "#7 Skipping PE — Source photo",
+    "08-laminar-flow/final": "#8 Laminar Flow — Final artwork",
+    "08-laminar-flow/photo": "#8 Laminar Flow — Source photo"
   }
 }

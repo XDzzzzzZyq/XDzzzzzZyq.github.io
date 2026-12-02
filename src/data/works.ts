@@ -31,7 +31,7 @@ const sources = import.meta.glob("../content/design/works/*/meta.json", {
   eager: true,
   import: "default",
 }) as Record<string, WorkSource>;
-const imageUrls = import.meta.glob("../content/design/works/*/images/*", {
+const imageUrls = import.meta.glob("../content/design/works/*/images/**/*", {
   eager: true,
   query: "?url",
   import: "default",

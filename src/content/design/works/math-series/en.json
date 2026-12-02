@@ -1,6 +1,6 @@
 {
   "title": "Maths Series",
-  "subtitle": "Itô-isometry / Quadratic Variation / Urysohn's Lemma",
+  "subtitle": "Itô-isometry / Quadratic Variation / Urysohn's Lemma / Tangent Bundle",
   "summary": "Turning the prettiest theorems from stochastic analysis, differential geometry and topology into images.",
   "tags": [
     "Graphic",
@@ -10,8 +10,8 @@
   "body": [
     "**Itô-isometry — the distance between any two square-integrable processes equals the distance between their Itô integrals:** an identity that bridges two spaces elegantly. A record of one of the most beautiful theorems from last term's stochastic analysis.",
     "Quadratic Variation — an operation that only works on stochastic differential equations. Through Itô's lemma it filters out the continuous drift term and keeps only the accumulated variance of the stochastic term; one of the important analytical tools in stochastic analysis.",
-    "Tangent Bundle — a structure formed by stitching together the tangent space at every point on a manifold. It is somewhat similar to traditional multivariable calculus, but from a more abstract point of view and a very important object in differential geometry.",
     "Urysohn's Lemma — a memento of the last big theorem from my topology course; the proof runs a full three pages. Urysohn constructed, along an almost entirely independent line of thought, a continuous function connecting two closed sets in a T4 space. Intuitively it is the potential between two conductors, or the existence of contour lines between two mountains — though the theorem reaches much further.",
+    "Tangent Bundle — a structure formed by stitching together the tangent space at every point on a manifold. It is somewhat similar to traditional multivariable calculus, but from a more abstract point of view and a very important object in differential geometry.",
     "These were made last year and I forgot to post them; I plan to finish the maths series."
   ],
   "links": {
