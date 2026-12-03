@@ -39,7 +39,10 @@ const label = String(index).padStart(2, "0");
   </div>
   <div class="entry__media">
     <a class="entry__thumb" href={href} tabindex="-1" aria-hidden="true">
-      <img src={cover} alt="" loading="lazy" decoding="async" />
+      <img data-research-thumbnail={cover} alt="" width="640" height="400" loading="lazy" decoding="async" fetchpriority="low" />
+      <noscript>
+        <img src={cover} alt="" width="640" height="400" loading="lazy" decoding="async" fetchpriority="low" />
+      </noscript>
     </a>
     <div class="entry__actions" hidden={!hasLinks}>
     {links.github && (

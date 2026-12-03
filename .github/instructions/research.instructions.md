@@ -60,5 +60,8 @@ Project list rendering
   from `coverImage`. Outputs live in the gitignored `public/research/derived/sm/`.
   List thumbnails fill their slots with centered cropping, preserving aspect ratio.
   Detail pages use the full original cover so plots and diagrams are not cropped.
+- Research list thumbnail URLs are activated after window load and a paint
+  opportunity by `src/scripts/research-thumbnails.ts`, then use native lazy
+  loading at low fetch priority. Keep the reserved image slots and noscript fallback.
 - Keep personal projects ordered by end date, newest first, with ongoing projects first,
   using `order` in metadata. Break ties by start date, newest first.

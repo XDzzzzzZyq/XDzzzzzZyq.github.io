@@ -787,6 +787,7 @@ html.reveal-pending [data-reveal] {
   display: block;
   flex: none;
   width: 100%;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
   border: 1px solid var(--rule);
   border-radius: var(--radius-sm);
@@ -796,11 +797,16 @@ html.reveal-pending [data-reveal] {
 .entry__thumb img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: center;
   filter: grayscale(1) contrast(1.05);
   transition: filter 200ms ease, transform 200ms ease;
+}
+
+.entry__thumb img[data-research-thumbnail]:not([src]) {
+  display: none;
 }
 
 .entry:hover .entry__thumb img {
