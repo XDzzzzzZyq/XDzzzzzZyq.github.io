@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import ResearchNav from "../components/ResearchNav.astro";
 import SearchOverlay from "../components/SearchOverlay.astro";
 import Lightbox from "../components/Lightbox.astro";
+import ProjectTitle from "../components/ProjectTitle.astro";
 import { getDict, htmlLang, projectHref, researchHomeHref, type Lang } from "../lib/i18n";
 import { getProject, getProjectsByCategory, localizeProject, renderProjectBody } from "../lib/projects";
 import "../styles/research.css";
@@ -63,7 +64,7 @@ const linkLabels: Record<string, string> = {
                 <span class="entry__sep" aria-hidden="true">/</span>
                 <span>{text.status}</span>
               </p>
-              <h2>{text.title}</h2>
+              <h2><ProjectTitle title={text.title} shortTitle={text.short_title} /></h2>
               <p class="research-hero__intro">{text.summary}</p>
               {text.affiliation && (
                 <p class="detail-affiliation">{dict.detail.affiliationPrefix} / {text.affiliation}</p>
@@ -117,12 +118,12 @@ const linkLabels: Record<string, string> = {
             </section>
             <nav class="detail-nav" aria-label={dict.detail.projectNavigation} data-reveal>
               {prev ? (
-                <a class="link-button" rel="prev" href={projectHref(lang, prev.slug)}>← {localizeProject(prev, lang).title}</a>
+                <a class="link-button" rel="prev" href={projectHref(lang, prev.slug)}>← {localizeProject(prev, lang).short_title}</a>
               ) : (
                 <a class="link-button" href={backHref}>← {dict.detail.backButton}</a>
               )}
               {next && (
-                <a class="link-button detail-nav__next" rel="next" href={projectHref(lang, next.slug)}>{localizeProject(next, lang).title} →</a>
+                <a class="link-button detail-nav__next" rel="next" href={projectHref(lang, next.slug)}>{localizeProject(next, lang).short_title} →</a>
               )}
             </nav>
           </>

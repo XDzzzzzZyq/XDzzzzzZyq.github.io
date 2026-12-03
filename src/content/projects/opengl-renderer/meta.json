@@ -2,6 +2,8 @@
   "slug": "opengl-renderer",
   "enable": true,
   "category": "personal",
+  "short_title": "OpenGL Renderer",
+  "short_titleCn": "OpenGL 渲染器",
   "title": "OpenGL Real-time Renderer",
   "titleCn": "OpenGL 实时渲染器",
   "year": "2022-Now",

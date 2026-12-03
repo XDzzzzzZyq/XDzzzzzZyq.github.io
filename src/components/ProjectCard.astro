@@ -1,5 +1,6 @@
 ---
 import type { ProjectRecord } from "../lib/projects";
+import ProjectTitle from "./ProjectTitle.astro";
 import { localizeProject } from "../lib/projects";
 import { projectHref, type Lang } from "../lib/i18n";
 
@@ -31,7 +32,7 @@ const label = String(index).padStart(2, "0");
         </>
       )}
     </p>
-    <h3 class="entry__title"><a href={href}>{text.title}</a></h3>
+    <h3 class="entry__title"><a href={href}><ProjectTitle title={text.title} shortTitle={text.short_title} /></a></h3>
     <p class="entry__summary">{text.summary}</p>
     <ul class="tag-list">
       {(text.tags || []).map((tag) => <li>{tag}</li>)}

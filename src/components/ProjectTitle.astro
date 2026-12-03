@@ -1,0 +1,14 @@
+---
+type Props = { title: string; shortTitle: string };
+const { title, shortTitle } = Astro.props;
+---
+<span class="project-title-full">{title}</span><span class="project-title-short">{shortTitle}</span>
+
+<style>
+  .project-title-short { display: none; }
+
+  @media (max-width: 52em) {
+    .project-title-full { display: none; }
+    .project-title-short { display: inline; }
+  }
+</style>

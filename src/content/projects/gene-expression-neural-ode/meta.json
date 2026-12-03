@@ -2,6 +2,8 @@
   "slug": "gene-expression-neural-ode",
   "enable": true,
   "category": "research",
+  "short_title": "Gene Expression Dynamics",
+  "short_titleCn": "基因表达动力学",
   "title": "Gene Expression Field Estimation via Poisson Resampling and Neural ODEs",
   "titleCn": "通过泊松重采样与神经 ODE 估计基因表达场",
   "year": "2024-2025",

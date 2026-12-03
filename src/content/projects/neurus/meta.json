@@ -2,6 +2,8 @@
   "slug": "neurus",
   "enable": true,
   "category": "personal",
+  "short_title": "Neurus",
+  "short_titleCn": "Neurus",
   "title": "Neurus: Programmable Real-time Neural Renderer",
   "titleCn": "Neurus：可编程实时神经渲染器",
   "year": "2026-Now",

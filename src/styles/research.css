@@ -1155,7 +1155,8 @@ html.reveal-pending [data-reveal] {
 }
 
 .detail-nav .link-button {
-  flex: 1 1 calc(50% - var(--space-1-2));
+  flex: 0 1 auto;
+  max-width: 100%;
   min-width: 0;
   padding-block: var(--space-1-4);
   overflow-wrap: anywhere;
@@ -1163,14 +1164,9 @@ html.reveal-pending [data-reveal] {
 }
 
 .detail-nav .detail-nav__next {
+  margin-left: auto;
   justify-content: flex-end;
   text-align: right;
-}
-
-@media (max-width: 36em) {
-  .detail-nav .link-button {
-    flex-basis: 100%;
-  }
 }
 
 /* ============================================================

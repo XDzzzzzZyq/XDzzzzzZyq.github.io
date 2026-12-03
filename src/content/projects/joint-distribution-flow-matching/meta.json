@@ -2,6 +2,8 @@
   "slug": "joint-distribution-flow-matching",
   "enable": true,
   "category": "research",
+  "short_title": "MissingJiT",
+  "short_titleCn": "MissingJiT",
   "title": "MissingJiT: Learning the Joint Distribution of Satellite Imagery from Missing Data",
   "titleCn": "MissingJiT: 从缺失数据中学习卫星影像的联合分布",
   "year": "2025-Now",

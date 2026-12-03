@@ -2,6 +2,8 @@
   "slug": "gvae-spatial-transcriptomics",
   "enable": true,
   "category": "research",
+  "short_title": "PinFuse",
+  "short_titleCn": "PinFuse",
   "title": "PinFuse: Physics-informed Advection-diffusion Modeling for Subcellular Denoising of High-resolution Spatial Transcriptomics",
   "titleCn": "PinFuse: 面向高分辨率空间转录组亚细胞去噪的物理信息对流扩散建模",
   "year": "2025-Now",

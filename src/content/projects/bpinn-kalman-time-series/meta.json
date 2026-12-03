@@ -2,6 +2,8 @@
   "slug": "bpinn-kalman-time-series",
   "enable": true,
   "category": "research",
+  "short_title": "Bayesian-PINN Kalman Filter",
+  "short_titleCn": "PINN–Kalman 滤波",
   "title": "Solving Time Series Inverse Problem by Combining Bayesian-PINN with Kalman Filter",
   "titleCn": "结合 Bayesian-PINN 与 Kalman 滤波求解时间序列反问题",
   "year": "2023-2024",

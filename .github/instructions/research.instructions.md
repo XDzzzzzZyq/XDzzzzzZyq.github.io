@@ -43,6 +43,10 @@ Markdown project details
 - Detail pages end with previous/next project links within the same category,
   following the list order and retaining the current language. The first entry
   links back to its category list in place of a previous project.
+- Each project's metadata has `short_title` and `short_titleCn`, with at most
+  three words per title. Jumpers always use these compact titles and fit their
+  labels. Project list and detail headings use them at widths up to 52em;
+  wider screens retain full titles, as do document titles and search results.
 - Standalone Markdown images become numbered figures at build time via
   `scripts/rehype-research-figures.mjs`. Use the optional Markdown image title
   (`![alt](./assets/figure.png "Figure 1. Short Title")`) for the right-aligned,

@@ -2,6 +2,8 @@
   "slug": "ref-gaussian-webgl",
   "enable": true,
   "category": "personal",
+  "short_title": "Ref-Gaussian",
+  "short_titleCn": "Ref-Gaussian",
   "title": "WebGL Implementation of Reflective Gaussian Splatting (Ref-Gaussian)",
   "titleCn": "Ref-Gaussian 的 WebGL 实现",
   "year": "2025-2026",

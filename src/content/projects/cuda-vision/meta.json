@@ -2,6 +2,8 @@
   "slug": "cuda-vision",
   "enable": true,
   "category": "personal",
+  "short_title": "CUDA Vision",
+  "short_titleCn": "CUDA 视觉",
   "title": "CUDA Image Processing Operator Development",
   "titleCn": "CUDA 图像处理算子开发",
   "year": "2024",

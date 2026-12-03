@@ -17,6 +17,8 @@ export type ProjectRecord = {
   category: ProjectCategory;
   title: string;
   titleCn?: string;
+  short_title: string;
+  short_titleCn?: string;
   year: string;
   status: string;
   statusCn?: string;
@@ -43,6 +45,7 @@ export type ProjectRecord = {
 export type LocalizedProjectRecord = Omit<
   ProjectRecord,
   | "titleCn"
+  | "short_titleCn"
   | "statusCn"
   | "affiliationCn"
   | "summaryCn"
@@ -115,6 +118,7 @@ const pickLocalizedArray = (lang: Lang, en: string[], cn?: string[]): string[] =
 export const localizeProject = (project: ProjectRecord, lang: Lang): LocalizedProjectRecord => ({
   ...project,
   title: pickLocalized(lang, project.title, project.titleCn),
+  short_title: pickLocalized(lang, project.short_title, project.short_titleCn),
   status: pickLocalized(lang, project.status, project.statusCn),
   affiliation: project.affiliation
     ? pickLocalized(lang, project.affiliation, project.affiliationCn)

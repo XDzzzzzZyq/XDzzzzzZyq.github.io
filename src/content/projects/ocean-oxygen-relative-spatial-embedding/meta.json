@@ -2,6 +2,8 @@
   "slug": "ocean-oxygen-relative-spatial-embedding",
   "enable": false,
   "category": "research",
+  "short_title": "Ocean Oxygen Modeling",
+  "short_titleCn": "海洋氧气建模",
   "title": "Enhancing Ocean Surface Oxygen Representation via Relative Spatial Embedding",
   "titleCn": "通过相对空间嵌入增强海洋表层氧表示",
   "year": "2024",
