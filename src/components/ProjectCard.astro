@@ -34,9 +34,6 @@ const label = String(index).padStart(2, "0");
     </p>
     <h3 class="entry__title"><a href={href}><ProjectTitle title={text.title} shortTitle={text.short_title} /></a></h3>
     <p class="entry__summary">{text.summary}</p>
-    <ul class="tag-list">
-      {(text.tags || []).map((tag) => <li>{tag}</li>)}
-    </ul>
   </div>
   <div class="entry__media">
     <a class="entry__thumb" href={href} tabindex="-1" aria-hidden="true">
@@ -45,6 +42,11 @@ const label = String(index).padStart(2, "0");
         <img src={cover} alt="" width="640" height="400" loading="lazy" decoding="async" fetchpriority="low" />
       </noscript>
     </a>
+  </div>
+  <div class="entry__footer">
+    <ul class="tag-list">
+      {(text.tags || []).map((tag) => <li>{tag}</li>)}
+    </ul>
     <div class="entry__actions" hidden={!hasLinks}>
     {links.github && (
       <a class="icon-link" href={links.github} target="_blank" rel="noopener noreferrer" aria-label={`GitHub — ${text.title}`}>

@@ -629,8 +629,8 @@ html.reveal-pending [data-reveal] {
 }
 
 /* ============================================================
-   Project entries — indexed rows with a fixed-width media column:
-   thumbnail on top, action buttons stacked underneath
+   Project entries — indexed rows with a fixed-width media column
+   and a shared tags/actions footer
    ============================================================ */
 
 .entry-list {
@@ -743,22 +743,15 @@ html.reveal-pending [data-reveal] {
 }
 
 .entry__summary {
-  margin: 0 0 var(--space-1);
+  margin: 0;
   max-width: 68ch;
   color: var(--color-text-muted);
   font-size: var(--text-small);
   line-height: 1.6;
 }
 
-/* Fixed-width media column keeps every thumbnail in the list at the same
-   width and aspect ratio, so covers line up down the column. The column
-   stretches to full card height so the action buttons land bottom-right,
-   on the same band as the tag row in the text column. */
+/* Fixed-width media column keeps covers aligned down the list. */
 .entry__media {
-  display: flex;
-  flex-direction: column;
-  align-self: stretch;
-  gap: var(--space-1);
   width: var(--thumb-col);
 }
 
@@ -793,12 +786,29 @@ html.reveal-pending [data-reveal] {
   transform: scale(1.03);
 }
 
+.entry__footer {
+  grid-column: 2 / -1;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1-2);
+  min-width: 0;
+}
+
+.entry__footer .tag-list {
+  flex: 1;
+  min-width: 0;
+}
+
+.entry__footer .tag-list li {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
 .entry__actions {
   display: flex;
-  flex-wrap: wrap;
+  flex: none;
   justify-content: flex-end;
   gap: var(--space-1-4);
-  margin-top: auto;
 }
 
 .entry__actions[hidden] {
@@ -1389,17 +1399,12 @@ body.search-open {
     padding-top: var(--space-1-2);
   }
 
-  /* Drop the cover and let the actions sit under the text column. */
+  /* Hide covers while keeping tags and actions together in the footer. */
   .entry {
     grid-template-columns: var(--entry-index-col) minmax(0, 1fr);
   }
 
   .entry__media {
-    grid-column: 2;
-    width: auto;
-  }
-
-  .entry__thumb {
     display: none;
   }
 
@@ -1455,8 +1460,8 @@ body.search-open {
     gap: var(--space-1-2);
   }
 
-  .entry__media {
-    grid-column: auto;
+  .entry__footer {
+    grid-column: 1 / -1;
   }
 
   .entry__index {

@@ -34,9 +34,9 @@
   --text-heading-small: clamp(1.15rem, 2.5vw, 1.5rem);
   --text-body: 1rem;
   --text-small: 0.85rem;
-  --h1-letter-spacing: -0.06em;
-  --h2-letter-spacing: -0.06em;
-  --h3-letter-spacing: -0.06em;
+  --h1-letter-spacing: -0.03em;
+  --h2-letter-spacing: -0.02em;
+  --h3-letter-spacing: -0.02em;
 
   --body-height: 200vh;
   --main-height: 400vh;
