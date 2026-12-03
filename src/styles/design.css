@@ -465,10 +465,7 @@ body.design-page .site-footer {
 }
 
 .design-hero__intro {
-  max-width: 62ch;
   margin: 0;
-  color: var(--color-text-muted);
-  line-height: 1.65;
 }
 
 .design-hero__mark {
@@ -792,16 +789,12 @@ body.design-page .site-footer {
   white-space: pre-line;
 }
 
-.work-card__summary a,
-.detail-hero__summary a,
-.detail-panel p a {
+.work-card__summary a {
   color: var(--color-accent-hover);
   text-decoration: none;
 }
 
-.work-card__summary strong,
-.detail-hero__summary strong,
-.detail-panel strong {
+.work-card__summary strong {
   font-weight: 700;
   color: var(--color-text);
 }
@@ -893,10 +886,7 @@ body.design-page .site-footer {
 }
 
 .detail-hero__summary {
-  max-width: 68ch;
   margin: 0 0 var(--space-1-2);
-  color: var(--color-text);
-  line-height: 1.65;
   white-space: pre-line;
 }
 
@@ -940,7 +930,7 @@ body.design-page .site-footer {
   padding: var(--panel-pad);
 }
 
-.detail-panel h2 {
+.detail-panel > h2 {
   margin: 0 0 var(--space-1-2);
   font-size: var(--label-size);
   font-weight: 700;
@@ -948,17 +938,6 @@ body.design-page .site-footer {
   text-transform: uppercase;
   color: var(--color-text-muted);
   text-align: left;
-}
-
-.detail-panel p {
-  margin: 0 0 var(--space-1-2);
-  color: var(--color-text);
-  line-height: 1.75;
-  white-space: pre-line;
-}
-
-.detail-panel p:last-child {
-  margin-bottom: 0;
 }
 
 .detail-panel .empty-state {
@@ -973,10 +952,6 @@ body.design-page .site-footer {
   align-items: center;
   gap: var(--space-1);
   margin-bottom: var(--space-1);
-}
-
-.about-body p {
-  margin: 0;
 }
 
 .about-avatar {

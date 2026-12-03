@@ -1,5 +1,6 @@
 ---
 import DesignLayout from "./DesignLayout.astro";
+import { renderDesignBody } from "../lib/design-body";
 import { getWork, getWorksBySection } from "../data/works";
 import type { Lang } from "../lib/i18n";
 import {
@@ -23,6 +24,7 @@ const { lang, slug } = Astro.props;
 const dict = getDesignDict(lang);
 const work = getWork(slug)!;
 const text = getWorkText(lang, slug)!;
+const bodyHtml = await renderDesignBody(lang, text.body);
 const meta = getSectionText(lang, work.section);
 const siblings = getWorksBySection(work.section);
 const position = siblings.findIndex((item) => item.slug === slug);
@@ -61,7 +63,7 @@ const playerSrc = work.video
         {text.title}
         {text.subtitle && <small>{text.subtitle}</small>}
       </h1>
-      <p class="detail-hero__summary" set:html={renderDesignInline(lang, text.summary)}></p>
+      <p class="detail-hero__summary prose-lead" set:html={renderDesignInline(lang, text.summary)}></p>
       <ul class="tag-list">
         {text.tags.map((tag) => <li>{tag}</li>)}
       </ul>
@@ -96,9 +98,9 @@ const playerSrc = work.video
     )}
 
     <section class="detail-panel" data-reveal>
-      <h2>{dict.ui.bodyTitle}</h2>
+      <h2 class="prose-heading">{dict.ui.bodyTitle}</h2>
       {text.body.length > 0 ? (
-        text.body.map((paragraph) => <p set:html={renderDesignInline(lang, paragraph)}></p>)
+        <div class="prose" set:html={bodyHtml}></div>
       ) : (
         <p class="empty-state">{dict.ui.noBody}</p>
       )}

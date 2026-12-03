@@ -30,7 +30,7 @@ const overview = sectionIds.map((id) => {
     <p class="design-hero__eyebrow label">{dict.ui.eyebrow}</p>
     <div class="design-hero__mark" aria-hidden="true"></div>
     <h1>{dict.ui.hubTitle}</h1>
-    <p class="design-hero__intro">{dict.ui.hubIntro}</p>
+    <p class="design-hero__intro prose-lead">{dict.ui.hubIntro}</p>
   </section>
 
   <div class="section-grid">
@@ -52,7 +52,7 @@ const overview = sectionIds.map((id) => {
   </div>
 
   <section class="detail-panel" id="about" data-reveal>
-    <h2>{dict.ui.aboutTitle}</h2>
+    <h2 class="prose-heading">{dict.ui.aboutTitle}</h2>
     <div class="about-body">
       <img
         class="about-avatar"
@@ -63,7 +63,7 @@ const overview = sectionIds.map((id) => {
         loading="lazy"
         decoding="async"
       />
-      <p set:html={renderDesignInline(lang, dict.ui.aboutBody)}></p>
+      <div class="prose"><p set:html={renderDesignInline(lang, dict.ui.aboutBody)}></p></div>
     </div>
     <div class="button-row">
       <a class="link-button link-button--primary" href="https://space.bilibili.com/302469604" target="_blank" rel="noopener noreferrer">Bilibili ↗</a>

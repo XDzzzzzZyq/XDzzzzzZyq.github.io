@@ -37,6 +37,9 @@ Content structure
 - Displayed images opt into the zoom overlay through data-lightbox; the overlay
   is shared with research via src/components/Lightbox.astro and src/scripts/lightbox.ts.
   Figure and overlay styles live in src/styles/figures.css and lightbox.css.
+- Work body copy is rendered as Markdown by `src/lib/design-body.ts`, retaining
+  existing bold text and @mentions and producing semantic paragraphs/lists.
+  It shares `.prose` typography with research; keep body-copy rules in prose.css.
 
 Known traps
 - Animated webp is the heaviest thing in the portfolio and resizing barely dents

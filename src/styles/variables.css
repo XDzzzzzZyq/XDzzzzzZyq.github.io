@@ -11,6 +11,9 @@
   --color-inverse: rgb(255, 245, 230);
   --font-body: 'Microsoft Yahei', 'Inter', 'Segoe UI', Arial, sans-serif;
   --font-display: var(--font-body);
+  --color-prose: color-mix(in srgb, var(--color-text) 82%, var(--color-bg));
+  --text-reading: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+  --text-reading-lead: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-pill: 999px;

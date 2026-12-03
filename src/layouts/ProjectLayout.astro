@@ -8,6 +8,7 @@ import { getDict, htmlLang, projectHref, researchHomeHref, type Lang } from "../
 import { getProject, getProjectsByCategory, localizeProject, renderProjectBody } from "../lib/projects";
 import "../styles/research.css";
 import "../styles/figures.css";
+import "../styles/prose.css";
 
 type Props = {
   lang: Lang;
@@ -65,7 +66,7 @@ const linkLabels: Record<string, string> = {
                 <span>{text.status}</span>
               </p>
               <h2><ProjectTitle title={text.title} shortTitle={text.short_title} /></h2>
-              <p class="research-hero__intro">{text.summary}</p>
+              <p class="research-hero__intro prose-lead">{text.summary}</p>
               {text.affiliation && (
                 <p class="detail-affiliation">{dict.detail.affiliationPrefix} / {text.affiliation}</p>
               )}
@@ -92,13 +93,13 @@ const linkLabels: Record<string, string> = {
             </section>
             {text.abstract && (
               <section class="detail-panel" data-reveal>
-                <h3>{dict.detail.abstract}</h3>
-                <p>{text.abstract}</p>
+                <h3 class="prose-heading">{dict.detail.abstract}</h3>
+                <div class="prose"><p>{text.abstract}</p></div>
               </section>
             )}
             <section class="detail-panel markdown-panel" data-reveal>
               {Content ? (
-                <div class="markdown-body">
+                <div class="markdown-body prose">
                   <Content />
                 </div>
               ) : (

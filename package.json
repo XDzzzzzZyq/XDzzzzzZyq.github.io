@@ -15,6 +15,7 @@
     "check": "astro check"
   },
   "dependencies": {
+    "@astrojs/markdown-remark": "^6.3.11",
     "astro": "^5.13.5",
     "gsap": "^3.13.0"
   },

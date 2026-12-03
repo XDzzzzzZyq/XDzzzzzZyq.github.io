@@ -9,6 +9,7 @@ import BackgroundSuns from "../components/BackgroundSuns.astro";
 import { getDict, htmlLang, interpolate, type Lang } from "../lib/i18n";
 import { getProjectsByCategory } from "../lib/projects";
 import "../styles/research.css";
+import "../styles/prose.css";
 
 type Props = {
   lang: Lang;
@@ -46,7 +47,7 @@ const devOnly = (text: string) => (import.meta.env.DEV ? text : undefined);
         <p class="hero__eyebrow label">{dict.site.brand} / {dict.site.title}</p>
         <div class="hero__mark" aria-hidden="true"></div>
         <h1 id="research-title">{dict.hero.title}</h1>
-        <p class="hero__intro">{dict.hero.intro}</p>
+        <p class="hero__intro prose-lead">{dict.hero.intro}</p>
         <dl class="spec-strip">
           <div class="spec">
             <dt>{dict.snapshot.name}</dt>
@@ -73,7 +74,7 @@ const devOnly = (text: string) => (import.meta.env.DEV ? text : undefined);
 
       <SectionBlock id="bio" index={1} title={dict.bio.title} description={dict.bio.description}>
         <div class="bio">
-          <div class="bio__prose" data-reveal>
+          <div class="bio__prose prose" data-reveal>
             <p>{dict.bio.paragraph1}</p>
             <p>{dict.bio.paragraph2}</p>
           </div>

@@ -30,6 +30,7 @@
 }
 
 .image-figure figcaption {
+  font-family: var(--font-body);
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
