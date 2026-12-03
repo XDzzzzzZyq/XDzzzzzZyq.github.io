@@ -1146,6 +1146,33 @@ html.reveal-pending [data-reveal] {
   width: max-content;
 }
 
+.detail-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-1-2);
+  margin: var(--space-1) 0 var(--space-2);
+}
+
+.detail-nav .link-button {
+  flex: 1 1 calc(50% - var(--space-1-2));
+  min-width: 0;
+  padding-block: var(--space-1-4);
+  overflow-wrap: anywhere;
+  justify-content: flex-start;
+}
+
+.detail-nav .detail-nav__next {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+@media (max-width: 36em) {
+  .detail-nav .link-button {
+    flex-basis: 100%;
+  }
+}
+
 /* ============================================================
    Markdown body (project detail long-form content)
    ============================================================ */

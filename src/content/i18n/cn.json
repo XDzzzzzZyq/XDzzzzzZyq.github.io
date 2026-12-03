@@ -77,6 +77,7 @@
     "githubButton": "GitHub"
   },
   "detail": {
+    "projectNavigation": "项目导航",
     "zoomImage": "放大图片",
     "closeImage": "关闭图片",
     "cover": "封面",

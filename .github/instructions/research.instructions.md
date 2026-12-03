@@ -40,6 +40,9 @@ Markdown project details
 - Keep the markdown focused on long-form content: motivation, method,
   results, references. Short summaries and metadata belong in the JSON.
 - All external links inside the markdown should be opened in a new tab.
+- Detail pages end with previous/next project links within the same category,
+  following the list order and retaining the current language. The first entry
+  links back to its category list in place of a previous project.
 - Standalone Markdown images become numbered figures at build time via
   `scripts/rehype-research-figures.mjs`. Use the optional Markdown image title
   (`![alt](./assets/figure.png "Figure 1. Short Title")`) for the right-aligned,
