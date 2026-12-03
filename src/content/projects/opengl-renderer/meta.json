@@ -14,6 +14,8 @@
   "abstract": "This renderer began in 2022 as a way to study graphics by implementing a complete real-time pipeline in C++ and OpenGL. Its experiments cover physically based materials, environment and area lighting, high-quality shadowing, signed distance fields, and spatio-temporal denoising. A shader editor, viewport, scene outliner, and parameter controls make it possible to inspect an effect and adjust its implementation within the same application. The project provides the earlier OpenGL foundation of a continuing renderer-development effort that now also includes Neurus, a separate Vulkan-based renderer and editor.",
   "abstractCn": "该渲染器始于 2022 年，通过用 C++ 与 OpenGL 实现完整的实时管线来学习图形学。实验覆盖基于物理的材质、环境光与面光源、高质量阴影、符号距离场及时空去噪。着色器编辑器、视口、场景列表与参数控件让效果观察和实现调整能够在同一应用中完成。它是持续进行的渲染器开发工作中较早的 OpenGL 实践；这项工作目前还包括独立的 Vulkan 渲染器与编辑器 Neurus。",
   "coverImage": "assets/cover.png",
+  "coverTitle": "OpenGL Lighting Test",
+  "coverTitleCn": "OpenGL 光照测试",
   "coverAlt": "An OpenGL lighting test with a tilted grid, a torus, and shadows on a plane.",
   "coverAltCn": "OpenGL 光照测试：倾斜网格、圆环及其在平面上投射的阴影。",
   "tags": [

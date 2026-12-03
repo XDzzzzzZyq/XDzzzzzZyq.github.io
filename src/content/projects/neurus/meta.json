@@ -14,6 +14,8 @@
   "abstract": "Neurus brings rendering experiments into an editable, programmable application built on C++20 and Vulkan. Its deferred PBR pipeline supports shadow mapping, ambient occlusion, image-based lighting, and temporal accumulation, while a Qt6 editor provides a dockable viewport, scene controls, and live GLSL editing. A Vulkan–PyTorch GPU memory connector integrates lightweight neural networks into the rendering pipeline. Project serialization and undo/redo preserve editing state, and embedded Python scripting plus a command-line interface enable repeatable scene changes and automated verification. The architecture separates scene data, editing operations, UI, and GPU rendering so new passes and tools can be developed within clear boundaries.",
   "abstractCn": "Neurus 将渲染实验组织为一个基于 C++20 与 Vulkan、可编辑且可编程的应用。延迟 PBR 管线支持阴影映射、环境光遮蔽、基于图像的光照与时间累积；Qt6 编辑器提供可停靠视口、场景控制及实时 GLSL 编辑。Vulkan–PyTorch GPU 显存连接器将轻量神经网络接入渲染管线。项目序列化与撤销/重做保存编辑状态，嵌入式 Python 脚本和命令行接口则支持可重复的场景操作与自动化验证。架构将场景数据、编辑操作、界面与 GPU 渲染分离，使新渲染 pass 和工具能够在清晰的边界内开发。",
   "coverImage": "assets/cover.png",
+  "coverTitle": "Neurus Rendering Preview",
+  "coverTitleCn": "Neurus 渲染预览",
   "coverAlt": "Neurus viewport showing shaded and wireframe geometry against a seaside sunset environment.",
   "coverAltCn": "Neurus 视口，在海边日落环境中展示着色几何体与线框几何体。",
   "tags": [

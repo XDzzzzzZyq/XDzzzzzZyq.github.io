@@ -15,6 +15,8 @@
   "abstract": "High-resolution spatial transcriptomics profiles gene expression at single-cell and subcellular resolution, but transcript diffusion and imperfect segmentation misassign molecules to neighbouring cells, and high-dimensional gene panels leave counts sparse. PinFuse models the physical transport behind that corruption instead of smoothing it away: a graph variational auto-encoder learns an explicit, mass-conserving advection-diffusion operator, and a frozen second stage returns extracellular molecules to their source cells. On Xenium mouse brain and Visium HD colon cancer, PinFuse improves latent structure, marker purity, and mass conservation over ResolVI, DenoIST, and SPLIT without deleting transcripts.",
   "abstractCn": "高分辨率空间转录组能在单细胞与亚细胞尺度测量基因表达，但转录本扩散与分割误差会把分子错配到邻近细胞，高维基因面板又使计数稀疏。PinFuse 不去抹平这些噪声，而是建模产生噪声的物理输运：图变分自编码器学习一个显式、质量守恒的对流扩散算子，冻结后的第二阶段再把胞外分子归回来源细胞。在小鼠脑 Xenium 与结肠癌 Visium HD 数据上，PinFuse 在潜空间结构、marker 纯净度与质量守恒上优于 ResolVI、DenoIST 与 SPLIT，且不丢弃转录本。",
   "coverImage": "assets/cover.png",
+  "coverTitle": "PinFuse Expression Maps",
+  "coverTitleCn": "PinFuse 表达图",
   "coverAlt": "PinFuse expression maps for Bcl11b and Slc17a7, with arrows showing inferred transport.",
   "coverAltCn": "PinFuse 的 Bcl11b 与 Slc17a7 表达图，以及用箭头表示的推断输运方向。",
   "tags": [

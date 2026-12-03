@@ -77,6 +77,10 @@
     "githubButton": "GitHub"
   },
   "detail": {
+    "zoomImage": "Enlarge image",
+    "closeImage": "Close image",
+    "cover": "Cover",
+    "figure": "Figure",
     "notFoundTitle": "Project not found",
     "notFoundMessage": "This project could not be found.",
     "backButton": "Back to projects",

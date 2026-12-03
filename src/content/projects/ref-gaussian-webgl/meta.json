@@ -14,6 +14,8 @@
   "abstract": "3D Gaussian Splatting renders photorealistic novel views in real time, and Reflective Gaussian Splatting (Ref-Gaussian) extends it to glossy and reflective materials, yet browser-native implementations either drop those physically based properties or fail to hold interactive frame rates on consumer hardware. This work ports the Ref-Gaussian pipeline to WebGL with custom shaders, optimized loading, and explicit memory budgeting. For Gaussian Surfels rasterization it proposes Approximate Tangent Axis (ATA) estimation, which produces smoother position maps and more stable shading across curved and reflective regions, while early alpha discard, chunk-level view-frustum culling, and chunk-based lazy updates raise throughput further. Delivered end to end — COLMAP reconstruction, Ref-Gaussian inference, post-processing, and Docker-based web deployment — the renderer sustains 60+ FPS on a consumer laptop (RTX 4060 Laptop) at markedly lower GPU utilization than a naive port.",
   "abstractCn": "3D Gaussian Splatting 能实时渲染照片级真实感的新视角，反射高斯泼溅（Ref-Gaussian）进一步将其扩展到光泽与反射材质，但浏览器原生实现往往要么舍弃这些基于物理的属性，要么在消费级硬件上达不到可交互帧率。本工作将 Ref-Gaussian 管线移植到 WebGL，配以自定义着色器、加载优化与显式的内存预算控制。针对高斯面片光栅化，提出近似切轴（ATA）估计，使位置图更平滑、在曲面与反射区域的着色更稳定；早期 alpha 丢弃、chunk 级视锥剔除与分块懒更新进一步提升吞吐。整套流程端到端交付——COLMAP 重建、Ref-Gaussian 推理、数据后处理与 Docker Web 部署——在消费级笔记本（RTX 4060 Laptop）上稳定保持 60+ FPS，且 GPU 占用显著低于朴素移植版本。",
   "coverImage": "assets/cover.png",
+  "coverTitle": "Ref-Gaussian Rendering Outputs",
+  "coverTitleCn": "Ref-Gaussian 渲染输出",
   "coverAlt": "Ref-Gaussian renderings of a desk scene with reflectance, depth, and normal outputs.",
   "coverAltCn": "桌面场景的 Ref-Gaussian 渲染，以及反射、深度与法线输出。",
   "tags": [

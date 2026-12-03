@@ -35,7 +35,8 @@ Content structure
   gitignored public/design/derived/sm/. The work cards, detail stack, and
   lightbox use full size originals.
 - Displayed images opt into the zoom overlay through data-lightbox; the overlay
-  itself lives in src/layouts/DesignLayout.astro and src/scripts/lightbox.ts.
+  is shared with research via src/components/Lightbox.astro and src/scripts/lightbox.ts.
+  Figure and overlay styles live in src/styles/figures.css and lightbox.css.
 
 Known traps
 - Animated webp is the heaviest thing in the portfolio and resizing barely dents

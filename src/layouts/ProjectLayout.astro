@@ -2,9 +2,11 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ResearchNav from "../components/ResearchNav.astro";
 import SearchOverlay from "../components/SearchOverlay.astro";
+import Lightbox from "../components/Lightbox.astro";
 import { getDict, htmlLang, researchHomeHref, type Lang } from "../lib/i18n";
 import { getProject, localizeProject, renderProjectBody } from "../lib/projects";
 import "../styles/research.css";
+import "../styles/figures.css";
 
 type Props = {
   lang: Lang;
@@ -72,7 +74,16 @@ const linkLabels: Record<string, string> = {
                   {text.tags.map((tag) => <li>{tag}</li>)}
                 </ul>
               )}
-              <img class="detail-cover" src={project.coverImage} alt={text.coverAlt || `${text.title} cover image`} />
+              <figure class="image-figure detail-cover">
+                <button class="image-figure__zoom" type="button" data-lightbox data-lightbox-src={project.coverImage} data-lightbox-title={text.coverTitle || dict.detail.cover} data-lightbox-caption={text.coverAlt || ""} aria-label={dict.detail.zoomImage}>
+                  <img src={project.coverImage} alt={text.coverAlt || text.title} decoding="async" />
+                </button>
+                <figcaption>
+                  <span>{dict.detail.cover}</span>
+                  <span class="image-figure__name">{text.coverTitle || dict.detail.cover}</span>
+                  {text.coverAlt && <span class="image-figure__caption">{text.coverAlt}</span>}
+                </figcaption>
+              </figure>
             </section>
             {text.abstract && (
               <section class="detail-panel" data-reveal>
@@ -110,4 +121,5 @@ const linkLabels: Record<string, string> = {
     <p>{dict.footer.copyright}</p>
   </footer>
   <SearchOverlay lang={lang} dict={dict} />
+  <Lightbox closeLabel={dict.detail.closeImage} />
 </BaseLayout>

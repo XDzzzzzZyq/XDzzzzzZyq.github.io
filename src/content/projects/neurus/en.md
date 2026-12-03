@@ -27,9 +27,9 @@ development effort spans more than 100,000 lines of C++/GLSL, study of over
 - **Project state.** Serialization and undo/redo make scene edits persistent
   and reversible.
 
-![Neurus editor with a rendered viewport, node-based render graph, scene outliner, and rendering controls](./assets/editor.png)
+![Neurus editor with a rendered viewport, node-based render graph, scene outliner, and rendering controls](./assets/editor.png "Figure 1. Editor Preview")
 
-*Editor preview: the viewport and render graph alongside scene and rendering controls.*
+*The viewport and render graph alongside scene and rendering controls.*
 
 ## Scripting and verification
 
@@ -44,6 +44,6 @@ and GPU rendering so each layer has a defined role.
 
 ## Source, documentation, and blog
 
-[Source code](https://github.com/XDzZyq/Neurus) ·
-[Architecture, editor, and build documentation](https://xdzzyq.github.io/Neurus/) ·
-[Development blog on Zhihu (Chinese)](https://www.zhihu.com/column/c_2071656966808658530)
+[Code](https://github.com/XDzZyq/Neurus) ·
+[Docs](https://xdzzyq.github.io/Neurus/) ·
+[Blog (Chinese)](https://www.zhihu.com/column/c_2071656966808658530)

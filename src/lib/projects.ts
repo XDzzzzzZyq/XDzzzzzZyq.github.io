@@ -31,6 +31,8 @@ export type ProjectRecord = {
   thumbnail: string;
   coverAlt?: string;
   coverAltCn?: string;
+  coverTitle?: string;
+  coverTitleCn?: string;
   tags: string[];
   tagsCn?: string[];
   links?: ProjectLinks;
@@ -46,6 +48,7 @@ export type LocalizedProjectRecord = Omit<
   | "summaryCn"
   | "abstractCn"
   | "coverAltCn"
+  | "coverTitleCn"
   | "tagsCn"
   | "detailsCn"
 > & {
@@ -119,6 +122,7 @@ export const localizeProject = (project: ProjectRecord, lang: Lang): LocalizedPr
   summary: pickLocalized(lang, project.summary, project.summaryCn),
   abstract: project.abstract ? pickLocalized(lang, project.abstract, project.abstractCn) : undefined,
   coverAlt: project.coverAlt ? pickLocalized(lang, project.coverAlt, project.coverAltCn) : undefined,
+  coverTitle: project.coverTitle ? pickLocalized(lang, project.coverTitle, project.coverTitleCn) : undefined,
   tags: pickLocalizedArray(lang, project.tags || [], project.tagsCn),
   details: project.details ? pickLocalizedArray(lang, project.details, project.detailsCn) : undefined,
 });

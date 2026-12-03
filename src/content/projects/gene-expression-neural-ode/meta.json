@@ -15,6 +15,8 @@
   "abstract": "Spatial transcriptomics returns sparse counts drawn from a continuous expression field that has already been blurred by transcript diffusion, which makes recovering the field an inverse problem rather than a smoothing exercise. This work formulates the measurement as a spatial Poisson sampling process over a diffused gene expression field, and reconstructs the field by reversing the diffusion with a Neural ODE. Since the reversed process is difficult to train from sparse supervision alone, training combines supervised pretraining with semi-supervised operator learning. The resulting model reconstructs the mean field accurately from sparse samples, and treats advection-diffusion simulation as an explicit forward model for biological measurement rather than an analogy.",
   "abstractCn": "空间转录组给出的是稀疏计数，而它们采自一个已被转录本扩散模糊过的连续表达场，因此恢复该场是一个反问题，而非简单的平滑处理。本工作将测量过程形式化为扩散后基因表达场上的空间泊松采样，并用神经 ODE 反演扩散来重建该场。由于仅凭稀疏监督难以训练反向过程，训练结合了监督预训练与半监督算子学习。所得模型能从稀疏样本准确重建均值场，并把对流扩散仿真作为生物测量的显式前向模型，而不只是一个类比。",
   "coverImage": "assets/learning-dynamics.svg",
+  "coverTitle": "Learning Trajectory",
+  "coverTitleCn": "学习轨迹",
   "coverAlt": "Cyan learning trajectory drawn through a dark grid of model states.",
   "coverAltCn": "青色的学习轨迹穿过深色模型状态网格。",
   "tags": [

@@ -35,25 +35,25 @@ for fast research prototyping.
 
 ## Visual examples
 
-![Grayscale building input alongside four binary edge-map outputs](./assets/figure1.png)
+![Grayscale building input alongside four binary edge-map outputs](./assets/figure1.png "Figure 1. Building Edge Maps")
 
-*Figure 1. Building-image processing: the grayscale input and four binary edge-map outputs.*
+*Building-image processing: the grayscale input and four binary edge-map outputs.*
 
-![Four binary shapes becoming progressively thinner across four panels](./assets/figure2.png)
+![Four binary shapes becoming progressively thinner across four panels](./assets/figure2.png "Figure 2. Morphological Thinning")
 
-*Figure 2. Morphological thinning on binary shapes.*
+*Morphological thinning on binary shapes.*
 
-![Binary circuit-board traces alongside three thinned representations](./assets/figure3.png)
+![Binary circuit-board traces alongside three thinned representations](./assets/figure3.png "Figure 3. Circuit-board Thinning")
 
-*Figure 3. Thinning examples on circuit-board traces.*
+*Thinning examples on circuit-board traces.*
 
-![Grayscale portrait alongside three binary image-processing outputs](./assets/figure4.png)
+![Grayscale portrait alongside three binary image-processing outputs](./assets/figure4.png "Figure 4. Binary Portrait Processing")
 
-*Figure 4. Binary processing examples on a grayscale portrait, showing changes in retained texture and contrast.*
+*Binary processing examples on a grayscale portrait, showing changes in retained texture and contrast.*
 
-![Three halftone renditions of a portrait with different dot patterns](./assets/figure5.png)
+![Three halftone renditions of a portrait with different dot patterns](./assets/figure5.png "Figure 5. Dithering")
 
-*Figure 5. Dithering examples representing grayscale tones with binary dot patterns.*
+*Dithering examples representing grayscale tones with binary dot patterns.*
 
 ## Repository
 

@@ -14,6 +14,8 @@
   "abstract": "Diffusion posterior sampling (DPS) turns a pretrained generative model into a solver for general inverse problems, but it assumes a score model already trained on the joint distribution of complete high-dimensional data. Satellite imagery breaks that assumption: clouds, sensor gaps, and failed acquisitions leave only incomplete observations, so no complete dataset exists from which to learn the joint distribution. MissingJiT learns this joint distribution directly from missing data — requiring no complete reference — and performs posterior sampling in the resulting flow-matching model, so conditioning on partial observations enables spatially coherent inpainting without task-specific retraining. Unconditioned sampling already reveals realistic geophysical structure. A manuscript is in preparation; method details will follow with the publication this year.",
   "abstractCn": "Diffusion posterior sampling（DPS）能把预训练生成模型变成通用反问题求解器，但它假设已有一个在完整高维数据联合分布上训练好的 score 模型。卫星影像不满足这一假设：云层、传感器缺口与失败的获取只留下不完整观测，因此并不存在可用于学习联合分布的完整数据集。MissingJiT 直接从缺失数据中学习该联合分布——无需任何完整参考——并在得到的 flow matching 模型上执行后验采样，从而以部分观测为条件、无需任务特定重训练即可实现空间连贯的影像补全。无条件采样已能呈现真实的地球物理结构。论文准备中，具体方法将随今年的发表一并公开。",
   "coverImage": "assets/cover.png",
+  "coverTitle": "MissingJiT Ocean Map",
+  "coverTitleCn": "MissingJiT 海洋地图",
   "coverAlt": "A grayscale global ocean map from the MissingJiT satellite imagery experiments.",
   "coverAltCn": "MissingJiT 卫星影像实验中的全球海洋灰度地图。",
   "tags": [

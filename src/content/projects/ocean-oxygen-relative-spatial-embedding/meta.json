@@ -14,6 +14,8 @@
   "abstract": "Ocean surface fields are observed as massive, irregularly sampled satellite time series, and it remains unsettled how spatial position should enter a transformer applied to such data. This work reproduces, modifies, and examines several transformer variants — Vision Transformer, Position-induced Transformer, and Relative Position Embedding — to assess whether relative spatial embedding improves ocean surface feature representation. Supporting the study, a satellite data matching system and a corresponding data loader stream time-series datasets at the hundreds-of-gigabytes scale, so that comparisons run on the full record rather than a convenient subset.",
   "abstractCn": "海洋表层场以海量、非规则采样的卫星时序形式被观测，而在这类数据上如何向 Transformer 注入空间位置信息仍无定论。本工作复现、修改并分析了若干 Transformer 变体——Vision Transformer、Position-induced Transformer 与 Relative Position Embedding——以评估相对空间嵌入是否能改善海洋表层特征表示。为支撑该研究，实现了卫星数据匹配系统与配套数据加载器，可流式处理数百 GB 规模的时序数据集，使比较建立在完整记录而非便于处理的子集之上。",
   "coverImage": "assets/geometric-systems.svg",
+  "coverTitle": "Spatial Embedding Illustration",
+  "coverTitleCn": "空间嵌入示意图",
   "coverAlt": "Geometric shapes and cyan circle on a warm grid background.",
   "coverAltCn": "几何形状与青色圆点，置于暖色网格背景上。",
   "tags": [

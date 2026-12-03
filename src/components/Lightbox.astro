@@ -1,0 +1,19 @@
+---
+import "../styles/lightbox.css";
+
+type Props = { closeLabel: string };
+const { closeLabel } = Astro.props;
+---
+<script src="../scripts/lightbox.ts"></script>
+<div class="lightbox" data-lightbox-root hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+  <figure class="lightbox__figure">
+    <img data-lightbox-image alt="" decoding="async" />
+    <figcaption>
+      <span id="lightbox-title" class="lightbox__title" data-lightbox-title></span>
+      <span class="lightbox__description" data-lightbox-caption hidden></span>
+    </figcaption>
+  </figure>
+  <button class="lightbox__close" type="button" aria-label={closeLabel}>
+    <span aria-hidden="true">×</span>
+  </button>
+</div>

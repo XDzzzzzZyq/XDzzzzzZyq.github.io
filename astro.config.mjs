@@ -1,4 +1,5 @@
 import { defineConfig } from "astro/config";
+import rehypeResearchFigures from "./scripts/rehype-research-figures.mjs";
 
 /**
  * Markdown external links open in a new tab.
@@ -24,7 +25,7 @@ export default defineConfig({
     format: "directory",
   },
   markdown: {
-    rehypePlugins: [rehypeExternalLinks],
+    rehypePlugins: [rehypeExternalLinks, rehypeResearchFigures],
   },
   vite: {
     build: {

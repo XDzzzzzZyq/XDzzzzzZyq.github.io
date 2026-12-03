@@ -1,9 +1,9 @@
 /**
- * Zoom view for the work images.
+ * Shared zoom view for design and research figures.
  *
  * Every image in a work's stack is wrapped in a `[data-lightbox]` button that
  * carries the full-size source. Clicking one fills the single overlay that
- * DesignLayout renders and fades it in over a dimmed page; clicking anywhere,
+ * Lightbox renders and fades it in over a dimmed page; clicking anywhere,
  * pressing Escape, or hitting the close button puts it away again.
  *
  * The overlay stays in the DOM `hidden` between openings so the transition has
@@ -12,9 +12,10 @@
 const overlay = document.querySelector<HTMLElement>("[data-lightbox-root]");
 const zoomImage = overlay?.querySelector<HTMLImageElement>("[data-lightbox-image]");
 const zoomCaption = overlay?.querySelector<HTMLElement>("[data-lightbox-caption]");
+const zoomTitle = overlay?.querySelector<HTMLElement>("[data-lightbox-title]");
 const zoomClose = overlay?.querySelector<HTMLButtonElement>(".lightbox__close");
 
-if (overlay && zoomImage && zoomCaption && zoomClose) {
+if (overlay && zoomImage && zoomCaption && zoomTitle && zoomClose) {
   const OPEN_CLASS = "is-open";
   const BODY_CLASS = "lightbox-open";
   const styles = getComputedStyle(document.documentElement);
@@ -22,13 +23,16 @@ if (overlay && zoomImage && zoomCaption && zoomClose) {
   let lastTrigger: HTMLElement | null = null;
 
   const open = (trigger: HTMLElement) => {
-    const src = trigger.dataset.lightboxSrc;
+    const image = trigger.querySelector("img");
+    const src = trigger.dataset.lightboxSrc || image?.currentSrc || image?.src;
     if (!src) return;
 
     lastTrigger = trigger;
     zoomImage.src = src;
     zoomImage.alt = trigger.querySelector("img")?.alt ?? "";
-    zoomCaption.textContent = trigger.dataset.lightboxCaption ?? "";
+    zoomTitle.textContent = trigger.dataset.lightboxTitle ?? trigger.dataset.lightboxCaption ?? "";
+    zoomCaption.textContent = trigger.dataset.lightboxTitle ? trigger.dataset.lightboxCaption ?? "" : "";
+    zoomCaption.hidden = !zoomCaption.textContent;
     overlay.hidden = false;
     document.body.classList.add(BODY_CLASS);
     // Next frame, so the browser has a hidden->visible state to transition from.
@@ -64,6 +68,10 @@ if (overlay && zoomImage && zoomCaption && zoomClose) {
   });
 
   document.addEventListener("keydown", (event) => {
+    if (!overlay.hidden && event.key === "Tab") {
+      event.preventDefault();
+      zoomClose.focus();
+    }
     if (event.key === "Escape") close();
   });
 }

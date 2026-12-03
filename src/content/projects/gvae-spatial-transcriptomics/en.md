@@ -19,9 +19,9 @@ counts out. It learns the forward advection-diffusion process that produced the
 corruption, recovering the expression field that was
 transported through solving the inverse problem.
 
-![PinFuse overview: sources of spatial contamination, the transport operator, and the two-stage architecture](./assets/figure1.png)
+![PinFuse overview: sources of spatial contamination, the transport operator, and the two-stage architecture](./assets/figure1.png "Figure 1. PinFuse Overview")
 
-*Figure 1. PinFuse is built around the transport that corrupts the data. A
+*PinFuse is built around the transport that corrupts the data. A
 mass-conserving advection-diffusion operator moves the true gene field to the
 field actually measured, and denoising inverts that move. (a) Information mixing
 from segmentation error, directional advection, and isotropic diffusion. (c)
@@ -79,9 +79,9 @@ attention layer whose weights come from the distance matrix.*
   neighbours, which is what allows a cell-level model to be reused on joint
   cell-molecule graphs.
 
-![PinFuse molecule reassignment for CEACAM5 and LYZ, source-cell-type assignment fractions, and comparison with the nearest-cell baseline](./assets/figure2.png)
+![PinFuse molecule reassignment for CEACAM5 and LYZ, source-cell-type assignment fractions, and comparison with the nearest-cell baseline](./assets/figure2.png "Figure 2. Extracellular Molecule Reassignment")
 
-*Figure 2. Extracellular molecule reassignment. The upper panels show inferred
+*Extracellular molecule reassignment. The upper panels show inferred
 source cells and predicted expression for CEACAM5 and LYZ in two regions of
 interest. The lower panels summarize per-gene assignment fractions by source
 cell type, cell and marker-molecule counts, and differences from the nearest-cell

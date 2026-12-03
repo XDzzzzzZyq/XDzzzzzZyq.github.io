@@ -40,6 +40,16 @@ Markdown project details
 - Keep the markdown focused on long-form content: motivation, method,
   results, references. Short summaries and metadata belong in the JSON.
 - All external links inside the markdown should be opened in a new tab.
+- Standalone Markdown images become numbered figures at build time via
+  `scripts/rehype-research-figures.mjs`. Use the optional Markdown image title
+  (`![alt](./assets/figure.png "Figure 1. Short Title")`) for the right-aligned,
+  uppercase title. An italic paragraph immediately after the image becomes its
+  smaller, centered, sentence-case caption; otherwise the image alt text is used.
+  Keep figure titles to at most five words (including the figure label/number).
+  Cover titles use `coverTitle` / `coverTitleCn` in metadata. The shadow belongs
+  to the image button; titles and captions sit below it, outside the shadow box.
+- Project figures and covers share the design caption styles in `figures.css`
+  and the `Lightbox.astro` zoom overlay. Preserve original aspect ratios.
 
 Search overlay
 - Lives in `src/components/SearchOverlay.astro` and `src/scripts/search.ts`.

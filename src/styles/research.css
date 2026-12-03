@@ -25,6 +25,8 @@ body.research-page {
      its panels instead of leaving a dead gutter on the right. */
   --detail-shell: calc(var(--grid-size) * 26);
   --label-size: 0.72rem;
+  --figure-title-size: 0.8rem;
+  --figure-caption-size: 0.75rem;
   --label-tracking: 0.14em;
   --entry-index-col: var(--space-1);
   --thumb-col: calc(var(--grid-size) * 5);
@@ -1069,15 +1071,12 @@ html.reveal-pending [data-reveal] {
 }
 
 .detail-cover {
-  display: block;
-  width: 100%;
   margin-top: var(--space-1);
-  height: auto;
+}
+
+.detail-cover img {
   max-height: 70vh;
   object-fit: contain;
-  border: 1px solid var(--rule);
-  border-radius: var(--panel-radius);
-  box-shadow: var(--shadow-soft);
 }
 
 .detail-affiliation,
@@ -1307,6 +1306,42 @@ html.reveal-pending [data-reveal] {
   max-width: 100%;
   height: auto;
   border: 1px solid var(--rule);
+}
+
+.research-page .image-figure {
+  margin-block: var(--space-1);
+  padding: 0;
+  overflow: visible;
+}
+
+.research-page .image-figure__zoom {
+  padding: var(--space-1-4);
+  background: var(--glass);
+  border: 1px solid var(--rule);
+  border-radius: var(--panel-radius);
+  box-shadow: var(--shadow-soft);
+}
+
+.research-page .image-figure__name {
+  flex: 1;
+}
+
+.research-page .image-figure figcaption,
+.research-page .lightbox__title {
+  font-size: var(--figure-title-size);
+}
+
+.research-page .image-figure figcaption {
+  padding-top: var(--space-1-2);
+}
+
+.research-page .lightbox__title {
+  display: block;
+  text-align: right;
+}
+
+.markdown-body .image-figure img {
+  border: 0;
 }
 
 /* ============================================================

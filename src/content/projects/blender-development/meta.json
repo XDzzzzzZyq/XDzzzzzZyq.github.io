@@ -14,6 +14,8 @@
   "abstract": "Blender initialized newly sculpted hair curves from fixed values, so a groom did not inherit the radius and other vertex attributes of the geometry it was grown among. This contribution to the curve sculpting and geometry editing pipeline interpolates those attributes from neighbouring existing curves instead, and carries the change through the user interface and the user-facing documentation, including its Chinese translation. A second thread of work targets curve mapping: a long-standing interaction issue was fixed, and multi-point selection with slider control was added across all curve-mapping operations. Five pull requests have been accepted into the official repository. In a codebase of this size the work is dominated by reading rather than writing: each change has to follow established conventions, thread through both the data layer and the interface, and clear public review before it lands.",
   "abstractCn": "Blender 中新雕刻的毛发曲线以固定值初始化，因此不会继承其所生长环境中已有几何的半径等顶点属性。本项贡献面向曲线雕刻与几何编辑管线，改为从邻近已有曲线插值这些属性，并将改动贯穿到用户界面与面向用户的文档（含中文翻译）。另一条工作线针对曲线映射：修复了一处由来已久的交互问题，并为所有曲线映射操作新增多点选择与滑块控制。目前已有 5 个 pull request 合入官方仓库。在这样体量的代码库中，工作的主体是读代码而非写代码：每个改动都要遵循既有约定、贯穿数据层与界面层，并通过公开评审才能合入。",
   "coverImage": "assets/cover.png",
+  "coverTitle": "Blender Hair Curves",
+  "coverTitleCn": "Blender 毛发曲线",
   "coverAlt": "Blender hair curves and the geometry-node setup used to inspect curve radii.",
   "coverAltCn": "Blender 毛发曲线与用于检查曲线半径的几何节点配置。",
   "tags": [

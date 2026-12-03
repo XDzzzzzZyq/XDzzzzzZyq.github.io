@@ -2,10 +2,12 @@
 import BaseLayout from "./BaseLayout.astro";
 import DesignNav from "../components/DesignNav.astro";
 import BackgroundSuns from "../components/BackgroundSuns.astro";
+import Lightbox from "../components/Lightbox.astro";
 import { htmlLang, type Lang } from "../lib/i18n";
 import { getDesignDict, renderDesignInline } from "../lib/design";
 import type { WorkSection } from "../data/works";
 import "../styles/design.css";
+import "../styles/figures.css";
 
 type Props = {
   lang: Lang;
@@ -32,7 +34,6 @@ const dict = getDesignDict(lang);
   <script src="../scripts/lang-redirect.ts"></script>
   <script src="../scripts/reveal.ts"></script>
   <script src="../scripts/work-card-links.ts"></script>
-  <script src="../scripts/lightbox.ts"></script>
   <script src="../scripts/design-intro.ts"></script>
   <div class="bg-layer" aria-hidden="true">
     <div class="bg-layer__mark"></div>
@@ -47,14 +48,5 @@ const dict = getDesignDict(lang);
   <footer class="site-footer">
     <p set:html={renderDesignInline(lang, dict.ui.footer)}></p>
   </footer>
-  {/* Zoom view for the work images; filled in by scripts/lightbox.ts on click. */}
-  <div class="lightbox" data-lightbox-root hidden>
-    <figure class="lightbox__figure">
-      <img data-lightbox-image src="" alt="" decoding="async" />
-      <figcaption data-lightbox-caption></figcaption>
-    </figure>
-    <button class="lightbox__close" type="button" aria-label={dict.ui.closeImage}>
-      <span aria-hidden="true">×</span>
-    </button>
-  </div>
+  <Lightbox closeLabel={dict.ui.closeImage} />
 </BaseLayout>
